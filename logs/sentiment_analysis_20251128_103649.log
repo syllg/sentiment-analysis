@@ -1,0 +1,12 @@
+2025-11-28 10:36:49 - main - INFO - ================================================================================
+2025-11-28 10:36:49 - main - INFO - Logging initialized
+2025-11-28 10:36:49 - main - INFO - Log file: logs\sentiment_analysis_20251128_103649.log
+2025-11-28 10:36:49 - main - INFO - ================================================================================
+2025-11-28 10:36:49 - main - INFO - API Base URL: <http://localhost:5000/>
+2025-11-28 10:36:49 - main - INFO - Using GPU: NVIDIA GeForce RTX 4050 Laptop GPU
+2025-11-28 10:36:49 - main - INFO - Loading model: w11wo/indonesian-roberta-base-sentiment-classifier
+2025-11-28 10:36:49 - main - INFO - Device: GPU
+2025-11-28 10:37:00 - tensorflow - WARNING - From C:\Users\sylvi\anaconda3\envs\sentiment\lib\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-11-28 10:37:04 - main - INFO - Model loaded successfully
+2025-11-28 10:37:04 - main - INFO - Confidence threshold: 0.88

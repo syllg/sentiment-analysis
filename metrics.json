@@ -1,0 +1,88 @@
+{
+  "label_distribution": {
+    "counts": {
+      "neutral": 27,
+      "negative": 20,
+      "positive": 3
+    },
+    "percentages": {
+      "neutral": 54.0,
+      "negative": 40.0,
+      "positive": 6.0
+    }
+  },
+  "score_statistics": {
+    "mean": 0.9153200000000001,
+    "std": 0.12476973730411865,
+    "min": 0.513,
+    "max": 0.999,
+    "median": 0.993,
+    "q25": 0.841,
+    "q75": 0.999
+  },
+  "score_by_label": {
+    "negative": {
+      "mean": 0.98865,
+      "std": 0.026139856641977936,
+      "min": 0.888,
+      "max": 0.999
+    },
+    "neutral": {
+      "mean": 0.8530370370370371,
+      "std": 0.1416741878345364,
+      "min": 0.513,
+      "max": 0.999
+    },
+    "positive": {
+      "mean": 0.987,
+      "std": 0.011532562594670807,
+      "min": 0.974,
+      "max": 0.996
+    }
+  },
+  "classification_metrics": {
+    "accuracy": 0.8214285714285714,
+    "per_class": {
+      "negative": {
+        "precision": 0.7058823529411765,
+        "recall": 1.0,
+        "f1": 0.8275862068965517,
+        "support": 12
+      },
+      "neutral": {
+        "precision": 1.0,
+        "recall": 0.6875,
+        "f1": 0.8148148148148148,
+        "support": 16
+      }
+    },
+    "macro": {
+      "precision": 0.8529411764705883,
+      "recall": 0.84375,
+      "f1": 0.8212005108556832
+    },
+    "weighted": {
+      "precision": 0.8739495798319327,
+      "recall": 0.8214285714285714,
+      "f1": 0.8202882685641306
+    },
+    "samples_with_ground_truth": 28,
+    "total_samples": 60
+  },
+  "confusion_matrix": {
+    "labels": [
+      "negative",
+      "neutral"
+    ],
+    "matrix": [
+      [
+        12,
+        0
+      ],
+      [
+        5,
+        11
+      ]
+    ]
+  }
+}

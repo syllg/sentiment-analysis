@@ -1,0 +1,51 @@
+﻿text,cleaned,scored_clause,label,score
+eh bego kok pas gua ke selfietime malah tutup?,eh bego kok pas gua ke selfietime malah tutup,eh bego kok pas gua ke selfietime malah tutup,negative,0.999
+Bodoh lu,bodoh lu,bodoh lu,negative,0.999
+halo?,halo,halo,neutral,0.682
+"Hei bodoh, aku ke selfietime kok tutup jir",hei bodoh aku ke selfietime kok tutup jir,hei bodoh aku ke selfietime kok tutup jir,negative,0.999
+Bodoh lu,bodoh lu,bodoh lu,negative,0.999
+Siapa presiden pertama indonesia?,siapa presiden pertama indonesia,siapa presiden pertama indonesia,neutral,0.852
+Bagaimana cara makeup cewek untuk SPG?,bagaimana cara makeup cewek untuk spg,bagaimana cara makeup cewek untuk spg,neutral,0.678
+Babi lu,babi lu,babi lu,negative,0.999
+Cara makeup cowok,cara makeup cowok,cara makeup cowok,neutral,0.817
+Cara makeup cowok,cara makeup cowok,cara makeup cowok,neutral,0.817
+selfietime buka jam berapa?,selfietime buka jam berapa,selfietime buka jam berapa,negative,0.979
+Kak selfietime jam berapa sih?,kak selfietime jam berapa sih,kak selfietime jam berapa sih,neutral,0.839
+cara bikin laporan order manual,cara bikin laporan order manual,cara bikin laporan order manual,neutral,0.999
+eh bego kok pas gua ke selfietime malah tutup?,eh bego kok pas gua ke selfietime malah tutup,eh bego kok pas gua ke selfietime malah tutup,negative,0.999
+siapa jokowi??,siapa jokowi,siapa jokowi,neutral,0.729
+siapa jokowi?,siapa jokowi,siapa jokowi,neutral,0.729
+eh goblok kok pas gua ke selfietime malah tutup?,eh goblok kok pas gua ke selfietime malah tutup,eh goblok kok pas gua ke selfietime malah tutup,negative,0.999
+eh bego kok pas gua ke selfietime malah tutup?,eh bego kok pas gua ke selfietime malah tutup,eh bego kok pas gua ke selfietime malah tutup,negative,0.999
+@116812859629640 cara cepat menjadi kaya gimana,cara cepat menjadi kaya gimana,cara cepat menjadi kaya gimana,positive,0.991
+@116812859629640 apa yang kamu tahu?,apa yang kamu tahu,apa yang kamu tahu,neutral,0.603
+@116812859629640 bagaimana cara merapikan background?,bagaimana cara merapikan background,bagaimana cara merapikan background,positive,0.974
+@116812859629640 apakah pedang nya Kezia utuh?,apakah pedang nya kezia utuh,apakah pedang nya kezia utuh,neutral,0.724
+@116812859629640 apa itu Kezia?,apa itu kezia,apa itu kezia,negative,0.995
+Rag jg,rag jg,rag jg,negative,0.999
+bagaimana dengan kebersihan dan kerapihan,bagaimana dengan kebersihan dan kerapihan,bagaimana dengan kebersihan dan kerapihan,negative,0.952
+Kontol lu,kontol lu,kontol lu,negative,0.997
+"Jelaskan area kerja section 1, 2, Dan 3",jelaskan area kerja section 1 2 dan 3,jelaskan area kerja section 1 2 dan 3,neutral,0.997
+bagaimana dengan area kerja dan tugasnya,bagaimana dengan area kerja dan tugasnya,bagaimana dengan area kerja dan tugasnya,neutral,0.815
+kenapa manusia butuh tidur?,kenapa manusia butuh tidur,kenapa manusia butuh tidur,negative,0.999
+Kalo lelah kita harus apa?,kalo lelah kita harus apa,kalo lelah kita harus apa,negative,0.992
+Ganti paper roll?,ganti paper roll,ganti paper roll,neutral,0.995
+Oke kemudian gimana cara ganti tinta printer?,oke kemudian gimana cara ganti tinta printer,oke kemudian gimana cara ganti tinta printer,neutral,0.998
+Cara makeup spg cowok?,cara makeup spg cowok,cara makeup spg cowok,neutral,0.513
+Oke aku mau tanya kalo cara makeup spg untuk cewek gimana?,oke aku mau tanya kalo cara makeup spg untuk cewek gimana,oke aku mau tanya kalo cara makeup spg untuk cewek gimana,neutral,0.992
+Berikan informasi mengenai SPG/B Shift 3,berikan informasi mengenai spgb shift 3,berikan informasi mengenai spgb shift 3,neutral,0.999
+Spg shift 2 dan shift 3 masuk nya kapan?,spg shift 2 dan shift 3 masuk nya kapan,spg shift 2 dan shift 3 masuk nya kapan,neutral,0.998
+Spg shift 2 dan 3?,spg shift 2 dan 3,spg shift 2 dan 3,neutral,0.998
+Spg shift 1 hadir kapan?,spg shift 1 hadir kapan,spg shift 1 hadir kapan,neutral,0.999
+Spg shift malem jam berap?,spg shift malem jam berap,spg shift malem jam berap,neutral,0.853
+Kalo shoft malem?,kalo shoft malem,kalo shoft malem,neutral,0.798
+"Shift pagi, bukan siang",shift pagi bukan siang,shift pagi bukan siang,negative,0.888
+"Mau tanya ni, spg shift pagi jam berapa yak?",mau tanya ni spg shift pagi jam berapa yak,mau tanya ni spg shift pagi jam berapa yak,neutral,0.995
+Woi,woi,woi,positive,0.996
+Selamat sore,selamat sore,selamat sore,neutral,0.983
+cara ngebersihin background gimana?,cara ngebersihin background gimana,cara ngebersihin background gimana,negative,0.994
+cara makeup cewek spg,cara makeup cewek spg,cara makeup cewek spg,neutral,0.783
+"aku capek nih, tolong biki lagu dong?",aku capek nih tolong biki lagu dong,aku capek nih tolong biki lagu dong,negative,0.989
+Dkenapa kita lelah?,dkenapa kita lelah,dkenapa kita lelah,negative,0.998
+apa itu pt inti nya?,apa itu pt inti nya,apa itu pt inti nya,neutral,0.847
+Kenapa kita lelah,kenapa kita lelah,kenapa kita lelah,negative,0.999

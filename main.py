@@ -3,44 +3,29 @@ import logging
 import os
 import re
 import string
+import pandas as pd
+import torch
 from datetime import datetime
 from pathlib import Path
 from typing import Dict, Optional
-
-import pandas as pd
-import torch
 from dotenv import load_dotenv
-from transformers import pipeline
-from sklearn.metrics import accuracy_score, precision_recall_fscore_support, confusion_matrix
+from transformers import AutoTokenizer, AutoModelForSequenceClassification
+from sklearn.feature_extraction.text import TfidfVectorizer
+from Sastrawi.StopWordRemover.StopWordRemoverFactory import StopWordRemoverFactory
+from Sastrawi.Dictionary.ArrayDictionary import ArrayDictionary
+from Sastrawi.StopWordRemover.StopWordRemover import StopWordRemover
+from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
+from evaluate import evaluate_metrics
 
-
-# ========= LOGGING SETUP =========
 def setup_logging(log_dir: str = "logs"):
-    """Setup logging with both console and file handlers."""
-    log_dir_path = Path(log_dir)
-    log_dir_path.mkdir(exist_ok=True)
-    
-    # Create log filename with timestamp
-    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    log_file = log_dir_path / f"sentiment_analysis_{timestamp}.log"
-    
-    # Configure root logger
     logging.basicConfig(
         level=logging.INFO,
         format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
         datefmt='%Y-%m-%d %H:%M:%S',
-        handlers=[
-            logging.FileHandler(log_file, encoding='utf-8'),
-            logging.StreamHandler()
-        ]
+        handlers=[logging.StreamHandler()]
     )
-    
     logger = logging.getLogger(__name__)
-    logger.info("=" * 80)
     logger.info("Logging initialized")
-    logger.info("Log file: %s", log_file)
-    logger.info("=" * 80)
-    
     return logger
 
 logger = setup_logging()
@@ -65,38 +50,96 @@ def _select_device() -> int:
     logger.warning("CUDA not available, using CPU")
     return -1
 
-
-# ====== MODEL ======
 DEVICE = _select_device()
-MODEL_ID = "w11wo/indonesian-roberta-base-sentiment-classifier"
-logger.info("Loading model: %s", MODEL_ID)
+PRIMARY_MODEL_ID = "taufiqdp/indonesian-sentiment"
+FALLBACK_MODEL_ID = "crypter70/IndoBERT-Sentiment-Analysis"
+
+logger.info("Loading model (primary): %s", PRIMARY_MODEL_ID)
 logger.info("Device: %s", "GPU" if DEVICE >= 0 else "CPU")
+
+_torch_device = torch.device(f"cuda:{DEVICE}") if DEVICE >= 0 else torch.device("cpu")
+
+
+def _load_bert_model(model_id: str):
+    logger.info("Trying to load BERT model: %s", model_id)
+    tok = AutoTokenizer.from_pretrained(model_id)
+    try:
+        mdl = AutoModelForSequenceClassification.from_pretrained(model_id, use_safetensors=True)
+    except Exception as e:
+        logger.warning("Failed to load with safetensors: %s", str(e))
+        mdl = AutoModelForSequenceClassification.from_pretrained(model_id)
+    mdl.to(_torch_device)
+    mdl.eval()
+    logger.info("Model %s loaded successfully", model_id)
+    return tok, mdl
+
+
 try:
-    clf = pipeline("sentiment-analysis", model=MODEL_ID, device=DEVICE)
-    logger.info("Model loaded successfully")
-except Exception as e:
-    logger.error("Error loading model: %s", str(e))
-    raise
+    MODEL_ID = PRIMARY_MODEL_ID
+    _tok, _mdl = _load_bert_model(PRIMARY_MODEL_ID)
+except Exception as e_primary:
+    logger.warning("Failed loading primary model '%s': %s", PRIMARY_MODEL_ID, str(e_primary))
+    logger.info("Falling back to model: %s", FALLBACK_MODEL_ID)
+    try:
+        MODEL_ID = FALLBACK_MODEL_ID
+        _tok, _mdl = _load_bert_model(FALLBACK_MODEL_ID)
+    except Exception as e_fallback:
+        logger.error("Error loading fallback model '%s': %s", FALLBACK_MODEL_ID, str(e_fallback))
+        raise
+
 CONFIDENCE_THRESHOLD = 0.88
 logger.info("Confidence threshold: %.2f", CONFIDENCE_THRESHOLD)
 
-
-# ========= CLEANING FUNCTIONS =========
-
+#CLEANING
 def strip_all_entities(text: str) -> str:
-    # remove \n dan \r dan lowercase
-    text = text.replace('\r', '').replace('\n', ' ').lower()
-    # remove links and mentions
-    text = re.sub(r"(?:\@|https?\://)\S+", "", text)
-    # remove non utf8/ascii characters
-    text = re.sub(r'[^\x00-\x7f]', r'', text)
-    banned_list = string.punctuation + 'Ã'+'±'+'ã'+'¼'+'â'+'»'+'§'
-    table = str.maketrans('', '', banned_list)
-    text = text.translate(table)
+    if text:
+        text = text.lower()
+        text = re.sub(r'[^a-z\s]', '', text)
+        text = re.sub(r'@[A-Za-z0-9_]+', '', text)
+        text = re.sub(r'#[A-Za-z0-9_]+', '', text)
+        text = re.sub(r'RT[\s]+', '', text)
+        text = re.sub(r'https?:\/\/\S+', '', text)
+        text = re.sub(r'[^A-Za-z0-9 ]', '', text)
+        text = re.sub(r'\s+', ' ', text).strip()
+    else:
+        text = ''
     return text
 
+
+SLANG_MAP = {
+    "gak": "tidak",
+    "ga": "tidak",
+    "nggak": "tidak",
+    "ngga": "tidak",
+    "ndak": "tidak",
+    "tdk": "tidak",
+    "bgt": "banget",
+    "banget": "sangat",
+    "jg": "juga",
+    "aja": "saja",
+    "doang": "saja",
+    "cuma": "hanya",
+    "cuman": "hanya",
+    "kok": "",
+    "nih": "",
+    "sih": "",
+    "lah": "",
+    "yak": "",
+    "woi": ""
+}
+
+
+def normalize_slang(text: str) -> str:
+    tokens = text.split()
+    norm = []
+    for t in tokens:
+        w = SLANG_MAP.get(t, t)
+        if w:
+            norm.append(w)
+    return " ".join(norm)
+
+
 def clean_hashtags(tweet: str) -> str:
-    """Hapus hashtag di akhir kalimat serta simbol '#' / '_' di tengah kalimat."""
     trailing_removed = " ".join(
         word.strip()
         for word in re.split(r'#(?!(?:hashtag)\b)[\w-]+(?=(?:\s+#[\w-]+)*\s*$)', tweet)
@@ -108,23 +151,167 @@ def filter_chars(text: str) -> str:
     """Buang kata yang mengandung karakter khusus tertentu."""
     return " ".join(word for word in text.split() if "$" not in word and "&" not in word)
 
+
 def remove_mult_spaces(text: str) -> str:
     return re.sub(r"\s\s+", " ", text).strip()
+
+
+def tokenize(text: str):
+    return re.findall(r"\b[a-z]+\b", text)
+
+
+NEGATION_WORDS = {"tidak", "bukan", "tak", "gak", "ga", "nggak", "enggak", "ndak"}
+
+
+def handle_negation_tokens(tokens):
+    out = []
+    i = 0
+    n = len(tokens)
+    while i < n:
+        t = tokens[i]
+        if t in NEGATION_WORDS and i + 1 < n:
+            nxt = tokens[i + 1]
+            out.append(f"{t}_{nxt}")
+            i += 2
+        else:
+            out.append(t)
+            i += 1
+    return out
+
+
+_stemmer = StemmerFactory().create_stemmer()
+_stop_remover = StopWordRemoverFactory().create_stop_word_remover()
+_extra_stop = {"kak", "sih", "nih", "yak", "banget", "bgt", "lah", "dong", "deh"}
+
+
+def remove_stopwords(text: str) -> str:
+    base = _stop_remover.remove(text)
+    toks = tokenize(base)
+    toks = [t for t in toks if t not in _extra_stop]
+    return " ".join(toks)
+
+
+def stem_text(text: str) -> str:
+    return _stemmer.stem(text)
+
+
+COMPLAINT_KEYWORDS = {
+    "tutup", "ga buka", "nggak buka", "kok tutup", "pelayanan", "service",
+    "lama", "lelet", "antri", "antre", "jelek", "buruk", "parah",
+    "kacau", "kecewa", "kapok", "gak jelas", "nggak jelas", "error", "gagal"
+}
+
+INSULT_WORDS = {
+    "bego", "bodoh", "goblok", "tolol", "anjing", "kontol", "babi", "bangsat",
+}
+
+BRAND_WORDS = {
+    "selfietime", "selfie time", "pt inti", "inti nya", "inti",
+}
+
+QUESTION = {
+    "siapa", "apa", "kenapa", "mengapa", "bagaimana", "gimana", "kapan", "dimana", "di mana", "kalo", "kalau"
+}
+
+WEAK_NEUTRAL_EXACT = {"", "woi"}
+
+GREETING_EXACT = {
+    "selamat pagi",
+    "selamat siang",
+    "selamat sore",
+    "selamat malam",
+    "pagi",
+    "siang",
+    "sore",
+    "malam",
+    "halo",
+    "hai",
+    "hi",
+    "assalamualaikum",
+    "assalamu'alaikum",
+}
+
+
+def postprocess_label(original_text: str, cleaned: str, label: str, score: float) -> str:
+    """
+    Post-process label dari model:
+    - Sapaan sederhana → neutral
+    - Makian → negative
+    - Complaint + brand → negative
+    - Pertanyaan umum tanpa brand → neutral
+    - Ekspresi capek/lelah tanpa brand → neutral
+    """
+    # pakai hasil cleaning pipeline
+    txt = (cleaned or original_text or "").strip().lower()
+
+    # 1) Sapaan murni → neutral
+    if txt in GREETING_EXACT:
+        return "neutral"
+
+    # 2) Sapaan + sedikit embel2 → neutral (contoh: "selamat sore kak")
+    toks = txt.split()
+    for g in GREETING_EXACT:
+        if txt.startswith(g + " ") and len(toks) <= 4:
+            return "neutral"
+
+    # 3) Hard negative: kata makian → negative
+    if any(w in txt for w in INSULT_WORDS):
+        return "negative"
+
+    # 4) Hard complaint: ada complaint + brand → negative
+    if any(w in txt for w in COMPLAINT_KEYWORDS) and any(b in txt for b in BRAND_WORDS):
+        return "negative"
+
+    # 5) Kasus super pendek / kosong → neutral
+    if txt in WEAK_NEUTRAL_EXACT:
+        return "neutral"
+
+    # 6) Kalimat tanya umum tanpa brand → neutral
+    contains_q = any(q in txt for q in QUESTION)
+    is_question = (original_text or "").strip().endswith("?")
+    if (contains_q or is_question) and not any(b in txt for b in BRAND_WORDS):
+        return "neutral"
+
+    # 7) Ekspresi capek/lelah tapi bukan komplain ke brand → neutral
+    if any(w in txt for w in ["capek", "lelah"]) and not any(b in txt for b in BRAND_WORDS):
+        return "neutral"
+
+    # 8) Default: pakai label dari model
+    return label
+
 
 def full_clean(text: str) -> str:
     """Pipeline cleaning penuh sebelum analisis kontras & sentimen."""
     t = strip_all_entities(text)
+    t = normalize_slang(t)
     t = clean_hashtags(t)
     t = filter_chars(t)
     t = remove_mult_spaces(t)
     return t
 
-# ========= CONTRAST HANDLING =========
 
+def preprocess_text(text: str) -> Dict:
+    cleaned = full_clean(text)
+    toks = tokenize(cleaned)
+    toks = handle_negation_tokens(toks)
+    text_neg = " ".join(toks)
+    no_stop = remove_stopwords(text_neg)
+    stemmed = stem_text(no_stop)
+    return {
+        "cleaned": cleaned,
+        "tokens": toks,
+        "no_stop": tokenize(no_stop),
+        "stemmed": stemmed,
+        "stemmed_tokens": tokenize(stemmed),
+    }
+
+
+#CONTRAST HANDLING
 CONTRAST_PAT = re.compile(
     r"\b(hanya saja|sayangnya|tetapi|namun|walaupun|walau|meskipun|meski|padahal|tapi|cuman|cuma)\b",
     flags=re.IGNORECASE
 )
+
 
 def pick_post_contrast_clause(text: str):
     """
@@ -141,248 +328,64 @@ def pick_post_contrast_clause(text: str):
     post = text[end:].strip(" ,.;:!?\n\t")
     return (post if post else text).strip(), token.lower()
 
+
 def sentiment_with_contrast(text: str):
-    # 1) cleaning dulu
+    # 1) cleaning 
     cleaned = full_clean(text)
     logger.debug("Cleaned text: %s", cleaned[:100] if len(cleaned) > 100 else cleaned)
-
     # 2) ambil klausa setelah kontras (jika ada) dari teks yang sudah dibersihkan
     clause, contrast_token = pick_post_contrast_clause(cleaned)
     if contrast_token:
-        logger.debug("Found contrast token '%s', using clause: %s", contrast_token, clause[:100] if len(clause) > 100 else clause)
-
+        logger.debug(
+            "Found contrast token '%s', using clause: %s",
+            contrast_token,
+            clause[:100] if len(clause) > 100 else clause,
+        )
     # 3) jalankan model pada klausa terpilih
     try:
-        res = clf(clause)[0]
-        label = res["label"].lower()
-        score = float(res["score"])
-        if label in {"positive", "negative"} and score < CONFIDENCE_THRESHOLD:
-            logger.debug("Score %.3f below threshold %.3f, changing label from %s to neutral", 
-                        score, CONFIDENCE_THRESHOLD, label)
-            label = "neutral"
+        inputs = _tok(clause, return_tensors="pt", truncation=True, padding="max_length", max_length=128)
+        inputs = {k: v.to(_torch_device) for k, v in inputs.items()}
+        with torch.no_grad():
+            logits = _mdl(**inputs).logits
+            probs = torch.softmax(logits, dim=-1)
+            score_val, pred_id = torch.max(probs, dim=-1)
+            score = float(score_val.item())
+            id2label = getattr(_mdl.config, "id2label", {})
+            raw_label = id2label.get(pred_id.item(), f"label_{pred_id.item()}")
+            raw_label_l = str(raw_label).strip().lower()
+            if raw_label_l in {"label_0", "positif", "positive", "pos"}:
+                label = "positive"
+            elif raw_label_l in {"label_1", "netral", "neutral", "neu"}:
+                label = "neutral"
+            elif raw_label_l in {"label_2", "negatif", "negative", "neg"}:
+                label = "negative"
+            else:
+                label = raw_label_l or "neutral"
+            if label in {"positive", "negative"} and score < CONFIDENCE_THRESHOLD:
+                label = "neutral"
     except Exception as e:
         logger.error("Error in sentiment classification: %s", str(e))
         label = "neutral"
         score = 0.0
 
     return {
-        "text": text,                # original
-        "cleaned": cleaned,          # setelah cleaning
-        "scored_clause": clause,     # bagian setelah kontras
-        "label": label,
+        "text": text,
+        "cleaned": cleaned,
+        "scored_clause": clause,
+        "label": postprocess_label(text, cleaned, label, score),
         "score": round(score, 3),
     }
 
-# ========= BATCH CSV PIPELINE =========
 
-def evaluate_metrics(
-    results_df: pd.DataFrame,
+#BATCH CSV PIPELINE
+def analyze_csv(
+    input_path: str,
+    output_path: str,
+    text_col: str = "text",
+    ground_truth_path: Optional[str] = None,
     ground_truth_col: Optional[str] = None,
-    ground_truth_df: Optional[pd.DataFrame] = None
-) -> Dict:
-    """
-    Evaluate metrics for sentiment analysis results.
-    
-    Args:
-        results_df: DataFrame with sentiment results (must have 'label' and 'score' columns)
-        ground_truth_col: Column name in ground_truth_df containing ground truth labels
-        ground_truth_df: DataFrame with ground truth labels (optional)
-    
-    Returns:
-        Dictionary containing evaluation metrics
-    """
-    logger.info("EVALUATING METRICS")
-    
-    metrics = {}
-    
-    # Basic distribution metrics
-    total_samples = len(results_df)
-    logger.info("Total samples: %d", total_samples)
-    
-    # Label distribution
-    label_counts = results_df['label'].value_counts().to_dict()
-    label_percentages = {label: (count / total_samples * 100) for label, count in label_counts.items()}
-    
-    metrics['label_distribution'] = {
-        'counts': label_counts,
-        'percentages': label_percentages
-    }
-    
-    logger.info("Label Distribution:")
-    for label, count in sorted(label_counts.items()):
-        logger.info("  %s: %d (%.2f%%)", label, count, label_percentages[label])
-    
-    # Score statistics
-    score_stats = results_df['score'].describe().to_dict()
-    metrics['score_statistics'] = {
-        'mean': float(score_stats.get('mean', 0)),
-        'std': float(score_stats.get('std', 0)),
-        'min': float(score_stats.get('min', 0)),
-        'max': float(score_stats.get('max', 0)),
-        'median': float(results_df['score'].median()),
-        'q25': float(results_df['score'].quantile(0.25)),
-        'q75': float(results_df['score'].quantile(0.75))
-    }
-    
-    logger.info("Score Statistics:")
-    logger.info("  Mean: %.3f", metrics['score_statistics']['mean'])
-    logger.info("  Std:  %.3f", metrics['score_statistics']['std'])
-    logger.info("  Min:  %.3f", metrics['score_statistics']['min'])
-    logger.info("  Max:  %.3f", metrics['score_statistics']['max'])
-    logger.info("  Median: %.3f", metrics['score_statistics']['median'])
-    
-    # Score distribution by label
-    score_by_label = {}
-    for label in results_df['label'].unique():
-        label_scores = results_df[results_df['label'] == label]['score']
-        score_by_label[label] = {
-            'mean': float(label_scores.mean()),
-            'std': float(label_scores.std()),
-            'min': float(label_scores.min()),
-            'max': float(label_scores.max())
-        }
-        logger.info("Score for '%s' label: mean=%.3f, std=%.3f", 
-                   label, score_by_label[label]['mean'], score_by_label[label]['std'])
-    
-    metrics['score_by_label'] = score_by_label
-    
-    # Classification metrics if ground truth is available
-    if ground_truth_df is not None and ground_truth_col is not None:
-        logger.info("=" * 80)
-        logger.info("COMPUTING CLASSIFICATION METRICS WITH GROUND TRUTH")
-        logger.info("=" * 80)
-        
-        # Map complaint_type to sentiment labels
-        def map_complaint_to_sentiment(complaint_type: str) -> str:
-            if pd.isna(complaint_type) or complaint_type == '':
-                return None
-            complaint_type = str(complaint_type).upper()
-            if 'HARD_COMPLAINT' in complaint_type:
-                return 'negative'
-            elif 'SOFT_COMPLAINT' in complaint_type:
-                return 'neutral'  # or could be 'positive' depending on context
-            return None
-        
-        # Merge results with ground truth
-        # Try to find a text column in ground truth (e.g., 'question', 'text')
-        text_cols_in_gt = [col for col in ground_truth_df.columns if col.lower() in ['question', 'text', 'input']]
-        
-        if 'text' in results_df.columns and text_cols_in_gt and ground_truth_col in ground_truth_df.columns:
-            # Match by text column
-            text_col_gt = text_cols_in_gt[0]
-            logger.info("Merging on text columns: '%s' (results) <-> '%s' (ground truth)", 'text', text_col_gt)
-            merged = results_df.merge(
-                ground_truth_df,
-                left_on='text',
-                right_on=text_col_gt,
-                how='inner',
-                suffixes=('_pred', '_true')
-            )
-            # Map complaint_type to sentiment
-            merged['ground_truth'] = merged[ground_truth_col].apply(map_complaint_to_sentiment)
-        else:
-            # Assume same order if indices match
-            if len(results_df) == len(ground_truth_df):
-                logger.info("Merging by index (assuming same order)")
-                merged = results_df.copy()
-                merged['ground_truth'] = ground_truth_df[ground_truth_col].apply(map_complaint_to_sentiment)
-            else:
-                logger.warning("Cannot merge ground truth: mismatched lengths or missing columns")
-                logger.warning("Results columns: %s", list(results_df.columns))
-                logger.warning("Ground truth columns: %s", list(ground_truth_df.columns))
-                return metrics
-        
-        # Filter out None values
-        valid_mask = merged['ground_truth'].notna()
-        merged_valid = merged[valid_mask]
-        
-        if len(merged_valid) > 0:
-            y_true = merged_valid['ground_truth'].tolist()
-            y_pred = merged_valid['label'].tolist()
-            
-            # Get unique labels
-            all_labels = sorted(set(y_true + y_pred))
-            
-            # Compute metrics
-            accuracy = accuracy_score(y_true, y_pred)
-            precision, recall, f1, support = precision_recall_fscore_support(
-                y_true, y_pred, labels=all_labels, average=None, zero_division=0
-            )
-            
-            # Per-class metrics
-            per_class_metrics = {}
-            for i, label in enumerate(all_labels):
-                per_class_metrics[label] = {
-                    'precision': float(precision[i]),
-                    'recall': float(recall[i]),
-                    'f1': float(f1[i]),
-                    'support': int(support[i])
-                }
-            
-            # Macro and weighted averages
-            macro_precision, macro_recall, macro_f1, _ = precision_recall_fscore_support(
-                y_true, y_pred, labels=all_labels, average='macro', zero_division=0
-            )
-            weighted_precision, weighted_recall, weighted_f1, _ = precision_recall_fscore_support(
-                y_true, y_pred, labels=all_labels, average='weighted', zero_division=0
-            )
-            
-            metrics['classification_metrics'] = {
-                'accuracy': float(accuracy),
-                'per_class': per_class_metrics,
-                'macro': {
-                    'precision': float(macro_precision),
-                    'recall': float(macro_recall),
-                    'f1': float(macro_f1)
-                },
-                'weighted': {
-                    'precision': float(weighted_precision),
-                    'recall': float(weighted_recall),
-                    'f1': float(weighted_f1)
-                },
-                'samples_with_ground_truth': len(merged_valid),
-                'total_samples': len(merged)
-            }
-            
-            # Confusion matrix
-            cm = confusion_matrix(y_true, y_pred, labels=all_labels)
-            metrics['confusion_matrix'] = {
-                'labels': all_labels,
-                'matrix': cm.tolist()
-            }
-            
-            logger.info("Accuracy: %.4f", accuracy)
-            logger.info("Macro F1: %.4f", macro_f1)
-            logger.info("Weighted F1: %.4f", weighted_f1)
-            logger.info("\nPer-class metrics:")
-            for label in all_labels:
-                logger.info("  %s: P=%.3f, R=%.3f, F1=%.3f, Support=%d",
-                           label,
-                           per_class_metrics[label]['precision'],
-                           per_class_metrics[label]['recall'],
-                           per_class_metrics[label]['f1'],
-                           per_class_metrics[label]['support'])
-            
-            logger.info("\nConfusion Matrix:")
-            logger.info("Labels: %s", all_labels)
-            for i, row in enumerate(cm):
-                logger.info("  %s: %s", all_labels[i], row.tolist())
-        else:
-            logger.warning("No valid ground truth labels found after mapping")
-    
-    logger.info("=" * 80)
-    logger.info("METRICS EVALUATION COMPLETE")
-    logger.info("=" * 80)
-    
-    return metrics
-
-
-def analyze_csv(input_path: str,
-                output_path: str,
-                text_col: str = "text",
-                ground_truth_path: Optional[str] = None,
-                ground_truth_col: Optional[str] = None,
-                metrics_output_path: Optional[str] = None):
+    metrics_output_path: Optional[str] = None,
+):
     """
     Baca CSV -> jalankan sentiment_with_contrast per baris -> simpan CSV baru.
 
@@ -392,7 +395,7 @@ def analyze_csv(input_path: str,
       - scored_clause
       - label
       - score
-    
+
     Args:
         input_path: Path to input CSV file
         output_path: Path to output CSV file
@@ -407,8 +410,7 @@ def analyze_csv(input_path: str,
     logger.info("Output file: %s", output_path)
     logger.info("Text column: %s", text_col)
     logger.info("=" * 80)
-    
-    # Read input CSV
+
     try:
         df = pd.read_csv(input_path)
         logger.info("Loaded CSV with %d rows and %d columns", len(df), len(df.columns))
@@ -417,7 +419,7 @@ def analyze_csv(input_path: str,
         logger.error("Error reading input CSV: %s", str(e))
         raise
 
-    # kalau kolom 'text' nggak ada, coba ambil kolom object pertama
+    # kalau kolom 'text' nggak ada, ambil kolom object pertama
     if text_col not in df.columns:
         candidate = next((c for c in df.columns if df[c].dtype == object), None)
         if candidate is None:
@@ -433,7 +435,6 @@ def analyze_csv(input_path: str,
     texts = df[text_col].astype(str).fillna("")
     logger.info("Processing %d texts...", len(texts))
 
-    # Process each text
     out_rows = []
     for idx, t in enumerate(texts):
         try:
@@ -460,10 +461,34 @@ def analyze_csv(input_path: str,
             })
 
     out_df = pd.DataFrame(out_rows)
+
+    # TF-IDF keywords
+    try:
+        tfidf_keywords = []
+        if len(out_df) > 0:
+            vec = TfidfVectorizer(token_pattern=r"\b[a-z]+\b")
+            X = vec.fit_transform(out_df["cleaned"].astype(str).tolist())
+            terms = vec.get_feature_names_out()
+            for i in range(X.shape[0]):
+                row = X[i]
+                if row.nnz == 0:
+                    tfidf_keywords.append("")
+                    continue
+                indices = row.indices
+                data = row.data
+                top_idx = data.argsort()[::-1][:5]
+                top_terms = [terms[indices[j]] for j in top_idx]
+                tfidf_keywords.append("; ".join(top_terms))
+        else:
+            tfidf_keywords = []
+        out_df["tfidf_keywords"] = tfidf_keywords
+    except Exception as e:
+        logger.warning("TF-IDF computation failed: %s", str(e))
+
     out_df.to_csv(output_path, index=False, encoding="utf-8-sig")
     logger.info("Saved sentiment results to: %s", output_path)
     logger.info("Results: %d rows written", len(out_df))
-    
+
     # Evaluate metrics
     ground_truth_df = None
     if ground_truth_path and os.path.exists(ground_truth_path):
@@ -472,13 +497,13 @@ def analyze_csv(input_path: str,
             logger.info("Loaded ground truth from: %s", ground_truth_path)
         except Exception as e:
             logger.warning("Could not load ground truth file: %s", str(e))
-    
+
     metrics = evaluate_metrics(
         out_df,
         ground_truth_col=ground_truth_col,
         ground_truth_df=ground_truth_df
     )
-    
+
     # Save metrics to file
     if metrics_output_path:
         with open(metrics_output_path, 'w', encoding='utf-8') as f:
@@ -490,22 +515,22 @@ def analyze_csv(input_path: str,
         with open(metrics_file, 'w', encoding='utf-8') as f:
             json.dump(metrics, f, indent=2, ensure_ascii=False)
         logger.info("Saved metrics to: %s", metrics_file)
-    
+
     logger.info("=" * 80)
     logger.info("CSV ANALYSIS COMPLETE")
     logger.info("=" * 80)
 
 
 if __name__ == "__main__":
-    INPUT_CSV  = "conversations.csv"          
-    OUTPUT_CSV = "conversations_with_sentiment.csv" 
+    INPUT_CSV = "conversations.csv"
+    OUTPUT_CSV = "conversations_with_sentiment.csv"
     METRICS_JSON = "metrics.json"
 
     analyze_csv(
-        INPUT_CSV, 
-        OUTPUT_CSV, 
+        INPUT_CSV,
+        OUTPUT_CSV,
         text_col="question",
-        ground_truth_path=INPUT_CSV, 
-        ground_truth_col="complaint_type",  
+        ground_truth_path=INPUT_CSV,
+        ground_truth_col="complaint_type",
         metrics_output_path=METRICS_JSON
     )

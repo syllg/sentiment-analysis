@@ -6,9 +6,7 @@ UVICORN ?= uvicorn
 install:
 	pip install -r requirements.txt
 
-run: api
-
-api:
+run:
 	$(UVICORN) api:app --reload
 
 batch:

@@ -1,10 +1,13 @@
 import io
+import json
+import os
 
 import pandas as pd
 from fastapi import FastAPI, HTTPException, UploadFile, File, Response, Query
 from typing import List
 
 from main import sentiment_with_contrast, logger
+from evaluate import evaluate_metrics
 from schema import SentimentRequest, SentimentBatchRequest, SentimentResult
 
 
@@ -65,6 +68,8 @@ def analyze_sentiment_batch(payload: SentimentBatchRequest):
 async def analyze_sentiment_csv(
     file: UploadFile = File(..., description="File CSV dengan kolom 'question'"),
     return_format: str = Query("json", description="Format hasil: 'json' atau 'csv'"),
+    include_metrics: bool = Query(False, description="Sertakan ringkasan metrics di respons JSON"),
+    save_metrics: bool = Query(False, description="Simpan metrics ke file metrics.json di server"),
 ):
     """
     Upload CSV file dan analisis sentimen untuk kolom 'question'.
@@ -80,21 +85,17 @@ async def analyze_sentiment_csv(
         raise HTTPException(status_code=400, detail="File harus berformat CSV.")
     
     try:
-        # Baca CSV dari file upload
         contents = await file.read()
         df = pd.read_csv(io.BytesIO(contents))
         
-        # Cek apakah kolom 'question' ada
         if 'question' not in df.columns:
             raise HTTPException(
                 status_code=400,
                 detail="Kolom 'question' tidak ditemukan dalam CSV. Pastikan file memiliki kolom 'question'."
             )
         
-        # Ambil teks dari kolom 'question'
         texts = df['question'].astype(str).fillna("")
         
-        # Analisis sentimen untuk setiap teks
         results = []
         for text in texts:
             res = sentiment_with_contrast(text)
@@ -106,12 +107,23 @@ async def analyze_sentiment_csv(
                 "score": res["score"],
             })
         
-        # Return sesuai format yang diminta
+        metrics = None
+        if include_metrics or save_metrics:
+            try:
+                result_df = pd.DataFrame(results)
+                metrics = evaluate_metrics(result_df)
+                if save_metrics:
+                    metrics_path = "metrics.json"
+                    with open(metrics_path, "w", encoding="utf-8") as f:
+                        json.dump(metrics, f, indent=2, ensure_ascii=False)
+                    logger.info("Saved metrics to: %s", metrics_path)
+            except Exception as e:
+                logger.error("Error computing metrics: %s", str(e))
+                metrics = None
+
         if return_format.lower() == "csv":
-            # Buat DataFrame dari hasil
             result_df = pd.DataFrame(results)
             
-            # Convert ke CSV string
             output = io.StringIO()
             result_df.to_csv(output, index=False, encoding="utf-8-sig")
             csv_string = output.getvalue()
@@ -122,7 +134,8 @@ async def analyze_sentiment_csv(
                 headers={"Content-Disposition": f"attachment; filename=sentiment_results.csv"}
             )
         else:
-            # Return JSON
+            if include_metrics and metrics is not None:
+                return {"results": results, "metrics": metrics}
             return results
             
     except pd.errors.EmptyDataError:

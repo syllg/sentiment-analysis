@@ -10,3 +10,5 @@ keras
 scikit-learn
 python-dotenv
 torch
+Sastrawi
+pipeline

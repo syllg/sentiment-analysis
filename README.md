@@ -35,7 +35,7 @@ All runtime dependencies are pinned inside `requirements.txt`.
 
 ## 4. Installation
 ```bash
-git clone https://github.com/<your-org>/sentiment-analysis.git
+git clone https://github.com/intinyagroup/sentiment-analysis.git
 cd sentiment-analysis
 python -m venv .venv && source .venv/bin/activate  # optional but recommended
 make install  # installs requirements.txt

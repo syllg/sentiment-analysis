@@ -1,0 +1,550 @@
+﻿id,result_log_id,question,complaint_type,label
+693e1f28ef4db92e4c4faab4,693e1f28ef4db92e4c4faab3,"*⚠Informasi Penting*
+Pesan ini dikirim sebagai pengingat agar kamu ters melakukan pengecekan masa aktif dan sisa kuota secara berkala melalui TRI WhatsApp. 
+
+Klik *Cek Paket* untuk detail informasi selengkapnya.",SOFT_COMPLAINT,NEUTRAL
+693c4a4d930c40638fd6905a,693c4a4d930c40638fd69059,Saya ingin terhubung dengan cs,HARD_COMPLAINT,NEGATIVE
+693c4a4036b27424f8a3e4ec,693c4a4036b27424f8a3e4eb,Tes,SOFT_COMPLAINT,NEUTRAL
+693c380d36b27424f8a3e4ea,693c380d36b27424f8a3e4e9,Ada toko di daerah jakarta barat?,SOFT_COMPLAINT,NEUTRAL
+693bd898ef4db92e4c4faab2,693bd898ef4db92e4c4faab1,Kamu siapa?,SOFT_COMPLAINT,NEUTRAL
+693bd87cef4db92e4c4faab0,693bd87cef4db92e4c4faaaf,"Hlo, kamu siapaa?",SOFT_COMPLAINT,NEUTRAL
+693b9d32ef4db92e4c4faaae,693b9d32ef4db92e4c4faaad,Tadi cara makeup cewek untuk spg gimana ya?,SOFT_COMPLAINT,NEUTRAL
+693b9cfb930c40638fd69058,693b9cfb930c40638fd69057,Aku mau tanya yang lain,SOFT_COMPLAINT,NEUTRAL
+693b9ccaef4db92e4c4faaac,693b9ccaef4db92e4c4faaab,Aku mau tanya lagi dong,SOFT_COMPLAINT,NEUTRAL
+693b9b5c930c40638fd69056,693b9b5c930c40638fd69055,Tadi gimana caranya?,SOFT_COMPLAINT,NEUTRAL
+693b9b3bef4db92e4c4faaaa,693b9b3bef4db92e4c4faaa9,Aku mau tanya lagi untuk bersihin printe rgimana ya?,SOFT_COMPLAINT,NEUTRAL
+693b9acf3d7f793d651fba6a,693b9acf3d7f793d651fba69,Oke makasi,SOFT_COMPLAINT,NEUTRAL
+693b9ab4930c40638fd69054,693b9ab4930c40638fd69053,Lalu absennya dimana ya?,SOFT_COMPLAINT,NEUTRAL
+693b9a9336b27424f8a3e4e8,693b9a9336b27424f8a3e4e7,Kalau shift 1 masuk jam berapa?,SOFT_COMPLAINT,NEUTRAL
+693b9a39ef4db92e4c4faaa8,693b9a39ef4db92e4c4faaa7,Untuk spg cewek makeup nya seperti apa?,SOFT_COMPLAINT,NEUTRAL
+693b99ee3d7f793d651fba68,693b99ee3d7f793d651fba67,Cara make up cewek,SOFT_COMPLAINT,NEUTRAL
+693b99a2ef4db92e4c4faaa6,693b99a2ef4db92e4c4faaa5,Gimana cara make up?,SOFT_COMPLAINT,NEUTRAL
+693b990b3d7f793d651fba66,693b990b3d7f793d651fba65,Gimana cara make up cewek spg?,SOFT_COMPLAINT,NEUTRAL
+693b98b5930c40638fd69052,693b98b5930c40638fd69051,"Oiya untuk voucher spg free punya aku sudah tidak bisa melakukan foto, itu gimana ya?",SOFT_COMPLAINT,NEUTRAL
+693b9873930c40638fd69050,693b9873930c40638fd6904f,Oke soalnya id card saya belum dapat,SOFT_COMPLAINT,NEGATIVE
+693b9658ef4db92e4c4faaa4,693b9658ef4db92e4c4faaa3,Kalau untuk idcard bagaimana ya?,SOFT_COMPLAINT,NEUTRAL
+693b96213d7f793d651fba64,693b96213d7f793d651fba63,"Sry, tadi bagaimana caranya?",SOFT_COMPLAINT,NEUTRAL
+693b95d1930c40638fd6904e,693b95d1930c40638fd6904d,Bagaimana input issue di clickup?,SOFT_COMPLAINT,NEUTRAL
+693b9596ef4db92e4c4faaa2,693b9596ef4db92e4c4faaa1,Kalo pada minggu ke 2?,SOFT_COMPLAINT,NEUTRAL
+693b9575930c40638fd6904c,693b9575930c40638fd6904b,Oke kalau jadwal GC kapan ya?,SOFT_COMPLAINT,NEUTRAL
+693b9550ef4db92e4c4faaa0,693b9550ef4db92e4c4faa9f,Seragamku sudah 3 bulan belum ku terima,SOFT_COMPLAINT,NEGATIVE
+693b949736b27424f8a3e4e6,693b949736b27424f8a3e4e5,Kenapa seragamku belum diterima? Sudah lewat 5 hari,SOFT_COMPLAINT,NEGATIVE
+693b94683d7f793d651fba62,693b94683d7f793d651fba61,Kenapa seragam ku belum dapet?,SOFT_COMPLAINT,NEGATIVE
+693b9433ef4db92e4c4faa9e,693b9433ef4db92e4c4faa9d,Mau tanya tentang seragam,SOFT_COMPLAINT,NEGATIVE
+693b9419ef4db92e4c4faa9c,693b9419ef4db92e4c4faa9b,Aku mau tanya tentang seragam,SOFT_COMPLAINT,NEGATIVE
+693b93edef4db92e4c4faa9a,693b93edef4db92e4c4faa99,Aku mau tanya tentang seragam yang udah 3 bulan,SOFT_COMPLAINT,NEGATIVE
+693b69d085e7f4f40e35cf4e,693b69d085e7f4f40e35cf4d,Bagaimana cara mandi?,SOFT_COMPLAINT,NEUTRAL
+693abff61cc485b9c4f4c2d5,693abff61cc485b9c4f4c2d4,Jadwal GC store kapan ya?,SOFT_COMPLAINT,NEUTRAL
+693abfd1a6a75bf0537b9d12,693abfd1a6a75bf0537b9d11,Kalo ada issue dalam mengisi clickup gimana?,SOFT_COMPLAINT,NEUTRAL
+693abf8c1cc485b9c4f4c2d3,693abf8c1cc485b9c4f4c2d2,Pengisian click up untuk week 2 gimana ya?,SOFT_COMPLAINT,NEUTRAL
+693abf0085e7f4f40e35cf4c,693abf0085e7f4f40e35cf4b,Gimana kalo ada input issue clickup?,SOFT_COMPLAINT,NEUTRAL
+693abe4808780623fc15e724,693abe4808780623fc15e723,"Eh gajadi deh, aku mau tanya tentang clickup aja, mau tanya di mos kan udah gaada studio pro,jadi untuk click up yg dialy photography ini ttp di isi apa gapapa ga diisi juga??Trs di week 3 di linknya ada note gc dibagi 2 week 2&3. Gc week 2 di upload sini apa gmna ya kak?",SOFT_COMPLAINT,NEUTRAL
+693abdd2a6a75bf0537b9d10,693abdd2a6a75bf0537b9d0f,Aku mau tanya lagi tentang seragam,SOFT_COMPLAINT,NEGATIVE
+693abbe7a6a75bf0537b9d0e,693abbe7a6a75bf0537b9d0d,Kalau untuk id card bagaimana tuh?,SOFT_COMPLAINT,NEUTRAL
+693abbaca6a75bf0537b9d0c,693abbaca6a75bf0537b9d0b,"Seragamku udah 2 bulan gadapet dapet, gimana ya?",SOFT_COMPLAINT,NEUTRAL
+693abb6ea6a75bf0537b9d0a,693abb6ea6a75bf0537b9d09,Aku mau tanya tentang seragam,SOFT_COMPLAINT,NEGATIVE
+693ab9f61cc485b9c4f4c2d1,693ab9f61cc485b9c4f4c2d0,Aku mau tanya tentang id card,SOFT_COMPLAINT,NEUTRAL
+693aa4cb85e7f4f40e35cf4a,693aa4cb85e7f4f40e35cf49,mau tanya kalau untuk input issue di *clickup* bagian mana yah kak?,SOFT_COMPLAINT,NEUTRAL
+693aa4441cc485b9c4f4c2cf,693aa4441cc485b9c4f4c2ce,aku mau tanya rules clickk up,SOFT_COMPLAINT,NEUTRAL
+693aa12ea6a75bf0537b9d08,693aa12ea6a75bf0537b9d07,mau tanya tentang click up,SOFT_COMPLAINT,NEUTRAL
+693aa1081cc485b9c4f4c2cd,693aa1081cc485b9c4f4c2cc,mau tanya ttg seragam,SOFT_COMPLAINT,NEGATIVE
+693a9b681cc485b9c4f4c2cb,693a9b681cc485b9c4f4c2ca,mau tanya tentang seragam,SOFT_COMPLAINT,NEGATIVE
+693a9a3b85e7f4f40e35cf48,693a9a3b85e7f4f40e35cf47,mau tanya ttg seragam saya 3 bulan belum dateng,SOFT_COMPLAINT,NEGATIVE
+693a936985e7f4f40e35cf3b,693a936985e7f4f40e35cf3a,mau tanya ttg seragam saya 3 bulan belum dateng,SOFT_COMPLAINT,NEGATIVE
+693a91841cc485b9c4f4c2c9,693a91841cc485b9c4f4c2c8,mau tanya tetang seragam saya udah 3 bulan,SOFT_COMPLAINT,NEGATIVE
+693a8ffba6a75bf0537b9d06,693a8ffba6a75bf0537b9d05,mau tanya ttg ID card saya belum datang atas nama aha,SOFT_COMPLAINT,NEGATIVE
+693a8dcd1cc485b9c4f4c2c7,693a8dcd1cc485b9c4f4c2c6,mau tanya tetang id card saya belum datang atas nama AHA,SOFT_COMPLAINT,NEGATIVE
+693a8c1385e7f4f40e35cf39,693a8c1385e7f4f40e35cf38,siang mau tanya tetang id card saya belum datang atas nama AHA,SOFT_COMPLAINT,NEGATIVE
+693a84e01cc485b9c4f4c2c5,693a84e01cc485b9c4f4c2c4,"selamat siang kak, untuk voucher free spg masih profil yg lama jadi kita gak bisa foto. gimana ya solusinya?",SOFT_COMPLAINT,NEUTRAL
+693a847c08780623fc15e718,693a847c08780623fc15e717,"selamat siang kak, untuk voucher free spg masih profil yg lama jadi kita gak bisa foto",SOFT_COMPLAINT,NEGATIVE
+693a827f1cc485b9c4f4c2c3,693a827f1cc485b9c4f4c2c2,"selamat siang kak, untuk voucher free spg masih profil yg lama jadi kita gak bisa foto, tolondiupdate ya",SOFT_COMPLAINT,NEGATIVE
+693a77d61cc485b9c4f4c2c1,693a77d61cc485b9c4f4c2c0,"selamat siang kak, untuk voucher free spg masih profil yg lama jadi kita gak bisa foto, tolondiupdate ya",SOFT_COMPLAINT,NEGATIVE
+693a7776a6a75bf0537b9d03,693a7776a6a75bf0537b9d02,"halo sore kak, mau nanya pengiriman baju seragam untuk ayani gak ada ya kak?",SOFT_COMPLAINT,NEUTRAL
+693a76ffa6a75bf0537b9d01,693a76ffa6a75bf0537b9d00,untuk jadwal gc store kapan ya,SOFT_COMPLAINT,NEUTRAL
+693a74b612c520a2785c0836,693a74b612c520a2785c0835,Mau tanya tentang gc week 2 kak di clickup belum ada linknyav,SOFT_COMPLAINT,NEUTRAL
+693a61cf081f9c6c26abfb5a,693a61cf081f9c6c26abfb59,Selfietime buka jam berapa ya?,SOFT_COMPLAINT,NEUTRAL
+693a5b4903d41d311d4f74e2,693a5b4903d41d311d4f74e1,Outlet selfietime ada dimana ajav,SOFT_COMPLAINT,NEUTRAL
+693a5aa803d41d311d4f74e0,693a5aa803d41d311d4f74df,ko gadijawab,SOFT_COMPLAINT,NEGATIVE
+693a5a8f081f9c6c26abfb58,693a5a8f081f9c6c26abfb57,Selfietime ad dmn ja?,SOFT_COMPLAINT,NEUTRAL
+693a592503d41d311d4f74de,693a592503d41d311d4f74dd,Lokasi store selfietime ada di mana aja?,SOFT_COMPLAINT,NEUTRAL
+693a5822e9c937c449579361,693a5822e9c937c449579360,frame event ada apa aja skrg,SOFT_COMPLAINT,NEUTRAL
+693a5801e9c937c44957935f,693a5801e9c937c44957935e,Ada toko di bandung?,SOFT_COMPLAINT,NEUTRAL
+693a57d6081f9c6c26abfb56,693a57d6081f9c6c26abfb55,tolong dikirim,SOFT_COMPLAINT,NEUTRAL
+693a57d303d41d311d4f74dc,693a57d303d41d311d4f74db,Ada store dibandung?,SOFT_COMPLAINT,NEUTRAL
+693a57d2e9c937c44957935d,693a57d2e9c937c44957935c,Saya belum dapat softcopy file nya,SOFT_COMPLAINT,NEGATIVE
+693a575fe9c937c44957935b,693a575fe9c937c44957935a,bisa tambah cetak ga ya?,SOFT_COMPLAINT,NEUTRAL
+693a572ce9c937c449579359,693a572ce9c937c449579358,pembayarannya bisa pakai apa saja,SOFT_COMPLAINT,NEUTRAL
+693a56ca081f9c6c26abfb54,693a56ca081f9c6c26abfb53,gimana cara membersihkan lensa,SOFT_COMPLAINT,NEUTRAL
+693a5657081f9c6c26abfb52,693a5657081f9c6c26abfb51,lokasi selfie time dimana aja,SOFT_COMPLAINT,NEUTRAL
+693a5612e9c937c449579357,693a5612e9c937c449579356,ada contoh fotonya ga?,SOFT_COMPLAINT,NEUTRAL
+693a55d3e9c937c449579355,693a55d3e9c937c449579354,bedanya strip sm collage apa?,SOFT_COMPLAINT,NEUTRAL
+693a552c03d41d311d4f74da,693a552c03d41d311d4f74d9,wide anglenya?,SOFT_COMPLAINT,NEUTRAL
+693a54dd03d41d311d4f74d8,693a54dd03d41d311d4f74d7,Klo saya mau 15 orang pesan yang mana?,SOFT_COMPLAINT,NEUTRAL
+693a54d69f0bb63d093993dc,693a54d69f0bb63d093993db,"kalo harga photobooth, wide angle, high angle?",SOFT_COMPLAINT,NEUTRAL
+693a5486081f9c6c26abfb50,693a5486081f9c6c26abfb4f,"halo, mau tanya harga photobooth",SOFT_COMPLAINT,NEUTRAL
+693a53fb03d41d311d4f74d6,693a53fb03d41d311d4f74d5,Gimana cara mandi?,SOFT_COMPLAINT,NEUTRAL
+693a53b89f0bb63d093993da,693a53b89f0bb63d093993d9,Tlong infokan detailnya,SOFT_COMPLAINT,NEUTRAL
+693a53b6081f9c6c26abfb4e,693a53b6081f9c6c26abfb4d,Gimana cara sabar?,SOFT_COMPLAINT,NEUTRAL
+693a53a8e9c937c449579353,693a53a8e9c937c449579352,Harganya brp?,SOFT_COMPLAINT,NEUTRAL
+693a536003d41d311d4f74d4,693a536003d41d311d4f74d3,Selain itu ada dimana lagi?,SOFT_COMPLAINT,NEUTRAL
+693a53329f0bb63d093993d8,693a53329f0bb63d093993d7,Selfietime ada studio pro gak?,SOFT_COMPLAINT,NEUTRAL
+693a532f03d41d311d4f74d2,693a532f03d41d311d4f74d1,Selfietime ada di jakarta ga?,SOFT_COMPLAINT,NEUTRAL
+693a4af6c06333940984bdbf,693a4af6c06333940984bdbe,Selfie time buka jam berapa?,SOFT_COMPLAINT,NEUTRAL
+693a4a8cf7d8c0d68bf72740,693a4a8cf7d8c0d68bf7273f,SELFIE TIME BUKA JAM BRP,HARD_COMPLAINT,NEUTRAL
+693a4719633c4d89d8b88958,693a4719633c4d89d8b88957,halo saya mau complain testing terkait foto saya yang rusak padahal baru dprint,SOFT_COMPLAINT,NEUTRAL
+693a4058633c4d89d8b8892e,693a4058633c4d89d8b8892d,saya mau bicara sama cs,HARD_COMPLAINT,NEUTRAL
+6938f903633c4d89d8b8892c,6938f903633c4d89d8b8892b,selfirtime buka jam brp?,SOFT_COMPLAINT,NEUTRAL
+6938f86e870c67692a9e4a50,6938f86e870c67692a9e4a4f,kamu siapa,SOFT_COMPLAINT,NEUTRAL
+6938f80f870c67692a9e4a4e,6938f80f870c67692a9e4a4d,halo aku mau tanya kamu siapa ya,SOFT_COMPLAINT,NEUTRAL
+6937d6c54b168a01cfc452ab,6937d6c54b168a01cfc452aa,bagaimana cara unlock,SOFT_COMPLAINT,NEUTRAL
+6937d2dfe7f435d043403c33,6937d2dfe7f435d043403c32,ada,SOFT_COMPLAINT,NEUTRAL
+6937d2b0633c4d89d8b8892a,6937d2b0633c4d89d8b88929,mau tanya lagi,SOFT_COMPLAINT,NEUTRAL
+6937d234633c4d89d8b88928,6937d234633c4d89d8b88927,"1. Selfietime buka jam berapa ya?
+2. Voucher ulang tahun berlaku kapan?
+3. Masa berlaku voucher sampai kapan?
+4. Kalau cara buat dapat sisa foto studio pro gimana ya?",SOFT_COMPLAINT,NEUTRAL
+6937bf59e7f435d043403c31,6937bf59e7f435d043403c30,Kalau cara buat dapat sisa foto studio pro gimana ya?,SOFT_COMPLAINT,NEUTRAL
+6937b6de633c4d89d8b888fe,6937b6de633c4d89d8b888fd,Kalau cara buat dapat sisa foto studio pro gimana ya?,SOFT_COMPLAINT,NEUTRAL
+6937b607870c67692a9e4a4c,6937b607870c67692a9e4a4b,Kalau cara buat dapat sisa foto studio pro gimana ya?,SOFT_COMPLAINT,NEUTRAL
+6937b555870c67692a9e4a4a,6937b555870c67692a9e4a49,Kalau softfile nya belum masuk gimana?,SOFT_COMPLAINT,NEUTRAL
+6937b38a870c67692a9e4a48,6937b38a870c67692a9e4a47,Kalo mau minta sofcopy filenya apakah bisa?,SOFT_COMPLAINT,NEUTRAL
+6937b34fe7f435d043403c2f,6937b34fe7f435d043403c2e,Cara jadi member gimana?,SOFT_COMPLAINT,NEUTRAL
+6937b0a7870c67692a9e4a46,6937b0a7870c67692a9e4a45,Paket fotonya ada apa aja ya?,SOFT_COMPLAINT,NEUTRAL
+6937ae19633c4d89d8b888fc,6937ae19633c4d89d8b888fb,Aku mau tanya dong,SOFT_COMPLAINT,NEUTRAL
+6937ac5a870c67692a9e4a44,6937ac5a870c67692a9e4a43,"*⚠Informasi Penting*
+Pesan ini dikirim sebagai pengingat agar kamu ters melakukan pengecekan masa aktif dan sisa kuota secara berkala melalui TRI WhatsApp. 
+
+Klik *Cek Paket* untuk detail informasi selengkapnya.",SOFT_COMPLAINT,NEUTRAL
+6937a85b633c4d89d8b888fa,6937a85b633c4d89d8b888f9,"Saya belum menerima cashback Selfie Points, apa yang harus saya lakukan?",SOFT_COMPLAINT,NEGATIVE
+6937a835633c4d89d8b888f8,6937a835633c4d89d8b888f7,Bagaimana cara menggunakan Selfie Points?,SOFT_COMPLAINT,NEUTRAL
+6937a80de7f435d043403c2d,6937a80de7f435d043403c2c,Kalau softcopy file nya belum masuk gimana?,SOFT_COMPLAINT,NEUTRAL
+6937a7d4870c67692a9e4a42,6937a7d4870c67692a9e4a41,Cara buat dapat sisa foto yang STUDIO PRO gimana?,HARD_COMPLAINT,NEUTRAL
+6937a755870c67692a9e4a40,6937a755870c67692a9e4a3f,selfietime points bisa ditukar uang tidak,SOFT_COMPLAINT,NEUTRAL
+6937a7294b168a01cfc452a8,6937a7294b168a01cfc452a7,saya mau apply voucher ulang tahun ni,SOFT_COMPLAINT,NEUTRAL
+6937a6f0870c67692a9e4a3e,6937a6f0870c67692a9e4a3d,selfietime Balikpapan ada dimana saja?,SOFT_COMPLAINT,NEUTRAL
+6937a65b4b168a01cfc452a6,6937a65b4b168a01cfc452a5,selfietime buka jam berapa?,SOFT_COMPLAINT,NEUTRAL
+69379fbb870c67692a9e4a3c,69379fbb870c67692a9e4a3b,buka jam berapa?,SOFT_COMPLAINT,NEUTRAL
+69379ad9633c4d89d8b888cd,69379ad9633c4d89d8b888cc,apa itu membership?,SOFT_COMPLAINT,NEUTRAL
+69379a3d633c4d89d8b888cb,69379a3d633c4d89d8b888ca,apa bisa dibooking,SOFT_COMPLAINT,NEUTRAL
+693799bd633c4d89d8b888c9,693799bd633c4d89d8b888c8,outletnya ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+693799a2870c67692a9e4a3a,693799a2870c67692a9e4a39,Outletnya ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+6937985e633c4d89d8b888c7,6937985e633c4d89d8b888c6,"gak ada, makasih",SOFT_COMPLAINT,NEUTRAL
+6937982be7f435d043403c2b,6937982be7f435d043403c2a,kagak ada,SOFT_COMPLAINT,NEUTRAL
+693797ffe7f435d043403c29,693797ffe7f435d043403c28,mang eak,SOFT_COMPLAINT,NEGATIVE
+693797c74b168a01cfc452a4,693797c74b168a01cfc452a3,bagaimana cara mandi,SOFT_COMPLAINT,NEUTRAL
+693796f095d2d5ca1f6c7a4b,693796f095d2d5ca1f6c7a4a,buka jam berapa selfietime?,SOFT_COMPLAINT,NEUTRAL
+6937969df8d74a7bbf1f3084,6937969df8d74a7bbf1f3083,saya mau tanya booth high angle di Jakarta di mana saja ya?,SOFT_COMPLAINT,NEUTRAL
+6937965e95d2d5ca1f6c7a49,6937965e95d2d5ca1f6c7a48,selfietime itu apa?,SOFT_COMPLAINT,NEUTRAL
+693795f395d2d5ca1f6c7a47,693795f395d2d5ca1f6c7a46,ini selfietime?,SOFT_COMPLAINT,NEUTRAL
+693795c8f8d74a7bbf1f3082,693795c8f8d74a7bbf1f3081,saya berbicara dengan siapa,SOFT_COMPLAINT,NEUTRAL
+6936a250f8d74a7bbf1f3080,6936a250f8d74a7bbf1f307f,"Gaada lagi, terima kasih",SOFT_COMPLAINT,NEUTRAL
+6936a14a7292d72318692b05,6936a14a7292d72318692b04,Oke terima kasih,SOFT_COMPLAINT,NEUTRAL
+69369d3995d2d5ca1f6c7a45,69369d3995d2d5ca1f6c7a44,Oke makasi,SOFT_COMPLAINT,NEUTRAL
+69369c37f8d74a7bbf1f307e,69369c37f8d74a7bbf1f307d,Gimana cara supaya menjadi orang kaya?,SOFT_COMPLAINT,NEUTRAL
+69369bf9f8d74a7bbf1f307c,69369bf9f8d74a7bbf1f307b,Aku ingin bertanya,SOFT_COMPLAINT,NEUTRAL
+69369bd4f8d74a7bbf1f307a,69369bd4f8d74a7bbf1f3079,"Aloo, ini kontak selfietime ya?",SOFT_COMPLAINT,NEUTRAL
+693697dcf8d74a7bbf1f3078,693697dcf8d74a7bbf1f3077,"Oke makasi, have a good day",SOFT_COMPLAINT,NEUTRAL
+693696e1f8d74a7bbf1f3076,693696e1f8d74a7bbf1f3075,"Kalo aku di jakarta, ada dimana aja tempatnya?",SOFT_COMPLAINT,NEUTRAL
+6936962ef8d74a7bbf1f3074,6936962ef8d74a7bbf1f3073,Harganya emang berapaan?,SOFT_COMPLAINT,NEUTRAL
+6936958cf8d74a7bbf1f3072,6936958cf8d74a7bbf1f3071,Kalo aku ingin melihat store ada dimana aja gimana caranya?,SOFT_COMPLAINT,NEUTRAL
+6936953cf8d74a7bbf1f3070,6936953cf8d74a7bbf1f306f,Informasi umum apa yang bisa saya dapatkan?,SOFT_COMPLAINT,NEUTRAL
+693695067292d72318692b03,693695067292d72318692b02,Apa saja yang bisa kamu jawab?,SOFT_COMPLAINT,NEUTRAL
+6936932c157ae661eac89c77,6936932c157ae661eac89c76,"Btw, Outlet selfietime ada dimana aja?",SOFT_COMPLAINT,NEUTRAL
+693692ed95d2d5ca1f6c7a43,693692ed95d2d5ca1f6c7a42,Kolaborasinya ada apa aja emangnyav,SOFT_COMPLAINT,NEUTRAL
+693691e3f8d74a7bbf1f306e,693691e3f8d74a7bbf1f306d,Kalo kolaborasi apakah bisa?,SOFT_COMPLAINT,NEUTRAL
+69369091f8d74a7bbf1f306c,69369091f8d74a7bbf1f306b,"FORM DELETE ACCOUNT  
+----------  
+Nama:  nana
+No hp yang digunakan:  827372
+Email yang digunakan:  jsjsjw@gmail.com",HARD_COMPLAINT,NEUTRAL
+69368fe0f8d74a7bbf1f306a,69368fe0f8d74a7bbf1f3069,Gimana cara hapus akun?,SOFT_COMPLAINT,NEUTRAL
+69368fb895d2d5ca1f6c7a41,69368fb895d2d5ca1f6c7a40,Kamu selfietime?,SOFT_COMPLAINT,NEUTRAL
+69368f90157ae661eac89c75,69368f90157ae661eac89c74,Siapa kamu,SOFT_COMPLAINT,NEUTRAL
+69368eeb7292d72318692b01,69368eeb7292d72318692b00,Kamu selfietime?,SOFT_COMPLAINT,NEUTRAL
+69368eca7292d72318692aff,69368eca7292d72318692afe,Siapa kamu?,SOFT_COMPLAINT,NEUTRAL
+69368e86f8d74a7bbf1f3067,69368e86f8d74a7bbf1f3066,Aku ingin bertanya lagi,SOFT_COMPLAINT,NEUTRAL
+69368e42f8d74a7bbf1f3065,69368e42f8d74a7bbf1f3064,"**FORM DELETE HISTORY TRANSACTION**  
+Nama:  nanacaw
+No hp yang digunakan:  082732
+Email yang digunakan:  kahsk@gmail.com
+No order:  jshs626
+Cabang:  MKG
+Tanggal foto:  6/12/2025",HARD_COMPLAINT,NEUTRAL
+69368df3f8d74a7bbf1f3063,69368df3f8d74a7bbf1f3062,Bagaimana cara hapus riwayat foto?,SOFT_COMPLAINT,NEUTRAL
+69368d68f8d74a7bbf1f3061,69368d68f8d74a7bbf1f3060,Apakah ini kontak selfietime?,SOFT_COMPLAINT,NEUTRAL
+69368d28157ae661eac89c73,69368d28157ae661eac89c72,Kamu siapa?,SOFT_COMPLAINT,NEUTRAL
+69368575401ac668c3997d4e,69368575401ac668c3997d4d,"**FORM DELETE HISTORY TRANSACTION**
+- Nama:  nanacaw
+- No hp yang digunakan:  081218451055
+- Email yang digunakan:  awnana123@gmail.com
+- No order:  HAH252
+- Cabang:  MKG
+- Tanggal foto:  12/5/2025",HARD_COMPLAINT,NEUTRAL
+693684eaf02ca25c7a623b70,693684eaf02ca25c7a623b6f,Cara hapus foto?,HARD_COMPLAINT,NEUTRAL
+69368212401ac668c3997d4c,69368212401ac668c3997d4b,Cara hapus akun?,HARD_COMPLAINT,NEUTRAL
+69368174079d91701d8bef8b,69368174079d91701d8bef8a,Klo cara hapus riwayat foto gimana ya?,HARD_COMPLAINT,NEUTRAL
+69368139079d91701d8bef89,69368139079d91701d8bef88,"Lalu, selfietime di jkt ada dimana aja?",SOFT_COMPLAINT,NEUTRAL
+69368101f02ca25c7a623b6e,69368101f02ca25c7a623b6d,Jika ingin mengajukan kolaborasi gimana caranya?,SOFT_COMPLAINT,NEUTRAL
+69367ceb401ac668c3997d4a,69367ceb401ac668c3997d49,Oke makasi,SOFT_COMPLAINT,NEUTRAL
+69367bca401ac668c3997d48,69367bca401ac668c3997d47,Kolaborasinya ada apa aja?,SOFT_COMPLAINT,NEUTRAL
+69367b21079d91701d8bef87,69367b21079d91701d8bef86,Gimana cara kolaborasi?,SOFT_COMPLAINT,NEUTRAL
+693677fbf4687757d526e6e5,693677fbf4687757d526e6e4,Gimana?,SOFT_COMPLAINT,NEUTRAL
+6936744ff31080f5ed24bbc0,6936744ff31080f5ed24bbbf,Gimana cara kerja sama?,SOFT_COMPLAINT,NEUTRAL
+69367421ce163760147dcc8b,69367421ce163760147dcc8a,Cara hapus riwayat foto?,SOFT_COMPLAINT,NEUTRAL
+693673f0f31080f5ed24bbbe,693673f0f31080f5ed24bbbd,Jika ingin mengajukan kolaborasi gimana caranya?,SOFT_COMPLAINT,NEUTRAL
+6936739df31080f5ed24bbbc,6936739df31080f5ed24bbbb,Apakah ada selfietime di bandung?,SOFT_COMPLAINT,NEUTRAL
+6936735670487efd9bcb3da2,6936735670487efd9bcb3da1,Apakah bisa kolaborasi?,SOFT_COMPLAINT,NEUTRAL
+693672f470487efd9bcb3da0,693672f470487efd9bcb3d9f,Gimana cara kolaborasi?,SOFT_COMPLAINT,NEUTRAL
+6936726df31080f5ed24bbba,6936726df31080f5ed24bbb9,Gimana cara collab?,SOFT_COMPLAINT,NEUTRAL
+693671ea70487efd9bcb3d9e,693671ea70487efd9bcb3d9d,Selfietime bukan jam berapa?,SOFT_COMPLAINT,NEUTRAL
+693671c070487efd9bcb3d9c,693671c070487efd9bcb3d9b,Aku mau tanya lagi,SOFT_COMPLAINT,NEUTRAL
+6936716870487efd9bcb3d9a,6936716870487efd9bcb3d99,Outlet di jawa dimana aja?,SOFT_COMPLAINT,NEUTRAL
+69364d73b202f16d024696e6,69364d73b202f16d024696e5,Selfietime buka jam berapa?,SOFT_COMPLAINT,NEUTRAL
+69364c73bd9b4082cc55109e,69364c73bd9b4082cc55109d,Gimana cara ngajak kolaborasi?,SOFT_COMPLAINT,NEUTRAL
+69364c381fb7ea304caf79ab,69364c381fb7ea304caf79aa,Gimana cara ngajak collab?,SOFT_COMPLAINT,NEUTRAL
+69364bdeb202f16d024696e4,69364bdeb202f16d024696e3,Outletnya da dmna ja?,SOFT_COMPLAINT,NEUTRAL
+69364b53bd9b4082cc55109c,69364b53bd9b4082cc55109b,Apa itu selfietime?,SOFT_COMPLAINT,NEUTRAL
+69364a0f1fb7ea304caf79a9,69364a0f1fb7ea304caf79a8,buka jam berapa?,SOFT_COMPLAINT,NEUTRAL
+693649dab202f16d024696e2,693649dab202f16d024696e1,dimana aja outlet selfietime jakarta,SOFT_COMPLAINT,NEUTRAL
+6936488e8e512c0e5d143404,6936488e8e512c0e5d143403,Selfietime buka jam berapa ya?,SOFT_COMPLAINT,NEUTRAL
+693648678e512c0e5d143402,693648678e512c0e5d143401,Aku mau tanya,SOFT_COMPLAINT,NEUTRAL
+693640ede79848d39900e4bd,693640ede79848d39900e4bc,Aku mau tanya,SOFT_COMPLAINT,NEUTRAL
+693640859ee5bf15b1db54b7,693640859ee5bf15b1db54b6,Kamu siapa?,SOFT_COMPLAINT,NEUTRAL
+6936404f8bb92d579379af94,6936404f8bb92d579379af93,Apakah ini kontak selfietime?,SOFT_COMPLAINT,NEUTRAL
+6932a61496acf0d1240ca714,6932a61496acf0d1240ca713,Bagaimana cara mandi?,SOFT_COMPLAINT,NEUTRAL
+69329ea996acf0d1240ca712,69329ea996acf0d1240ca711,"Nama :  Nana Caw
+No hp yang digunakan :  081218451055
+Email yang digunakan :  awnanaj@gmail.com
+No order :  jabs62
+Cabang :  MKG
+Tanggal foto :  12/2/2025",HARD_COMPLAINT,NEUTRAL
+69329e668d5a05e45fe2f70f,69329e668d5a05e45fe2f70e,Gimana cara hapus riwayat foto?,SOFT_COMPLAINT,NEUTRAL
+69329e053e15855f42088be9,69329e053e15855f42088be8,Gimana cara hapus foto?,HARD_COMPLAINT,NEUTRAL
+693299f085c0abc46bed448c,693299f085c0abc46bed448b,Bagaimana cara menghapus riwayat foto?,HARD_COMPLAINT,NEUTRAL
+69328f473fdec00a7861db98,69328f473fdec00a7861db97,Dan kalau saya lupa hard copy nya bagaimana ya?,SOFT_COMPLAINT,NEUTRAL
+69328db93fdec00a7861db96,69328db93fdec00a7861db95,Kalau saya foto di Summarecon bekasi terus saya lupa ambil soft file bagaimana ya,SOFT_COMPLAINT,NEUTRAL
+69328c18bc702381ae1687ca,69328c18bc702381ae1687c9,Ini selfie time di Bekasi ya?,SOFT_COMPLAINT,NEUTRAL
+69328a503fdec00a7861db94,69328a503fdec00a7861db93,siapa aku?,SOFT_COMPLAINT,NEUTRAL
+693288c22982e2c241c65924,693288c22982e2c241c65923,Selfietime di jakarta dimana?,SOFT_COMPLAINT,NEUTRAL
+693288580002d152e86fb52b,693288580002d152e86fb52a,siapa joowi,SOFT_COMPLAINT,NEUTRAL
+693288102982e2c241c65922,693288102982e2c241c65921,kamo selfietime?,SOFT_COMPLAINT,NEUTRAL
+693287edb291c710a695f391,693287edb291c710a695f390,siapa kamu,SOFT_COMPLAINT,NEUTRAL
+693287ca2982e2c241c65920,693287ca2982e2c241c6591f,alo,SOFT_COMPLAINT,NEUTRAL
+693280ea0002d152e86fb529,693280ea0002d152e86fb528,Mau tanya ini selfie time ya?,SOFT_COMPLAINT,NEUTRAL
+693280ce2982e2c241c6591e,693280ce2982e2c241c6591d,maksudku outlet temetik ada gak?,SOFT_COMPLAINT,NEUTRAL
+693280452982e2c241c6591c,693280452982e2c241c6591b,selfie time tematik ada gak?,SOFT_COMPLAINT,NEUTRAL
+693280110002d152e86fb527,693280110002d152e86fb526,selfietime di jawa barat ada apa aja?,SOFT_COMPLAINT,NEUTRAL
+69327196101f78c72b50c6db,69327196101f78c72b50c6da,selfie time ada dimana aja ya?,SOFT_COMPLAINT,NEUTRAL
+6932708d6bbe370b8b490aa3,6932708d6bbe370b8b490aa2,selfietime buka jam brp?,SOFT_COMPLAINT,NEUTRAL
+693270143c4d1cb6072456fb,693270143c4d1cb6072456fa,selfietime ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+69326ff3dffb61aef0605610,69326ff3dffb61aef060560f,ola,SOFT_COMPLAINT,NEUTRAL
+69326743d01d275da769ff0b,69326743d01d275da769ff0a,toko selfie time ada dimana aj?,SOFT_COMPLAINT,NEUTRAL
+693266cee0dee508a03df511,693266cee0dee508a03df510,cara make up,SOFT_COMPLAINT,NEUTRAL
+6932667ed01d275da769ff09,6932667ed01d275da769ff08,@116812859629640 kamu jawab internal atau external?,SOFT_COMPLAINT,NEUTRAL
+69326165d01d275da769ff07,69326165d01d275da769ff06,cara laundry accesories,SOFT_COMPLAINT,NEUTRAL
+6932609f32b16b5df6bb3ba9,6932609f32b16b5df6bb3ba8,cara ganti paper roll,SOFT_COMPLAINT,NEUTRAL
+69326017e0dee508a03df50f,69326017e0dee508a03df50e,untuk id card kapan saya bisa terima?,SOFT_COMPLAINT,NEUTRAL
+69325fdbe0dee508a03df50d,69325fdbe0dee508a03df50c,ketentuan seragam spg,SOFT_COMPLAINT,NEUTRAL
+69325f66d01d275da769ff05,69325f66d01d275da769ff04,tower fan itu apa dan bersihin nya gimana,SOFT_COMPLAINT,NEUTRAL
+69325edf60dd30080dbe14fe,69325edf60dd30080dbe14fd,pembersihan cpu\,SOFT_COMPLAINT,NEUTRAL
+69325eafee82994519711277,69325eafee82994519711276,cara membersihkan printer,SOFT_COMPLAINT,NEUTRAL
+693257daee82994519711275,693257daee82994519711274,jadi gimana?,SOFT_COMPLAINT,NEUTRAL
+6932576560dd30080dbe14fc,6932576560dd30080dbe14fb,woi jadi apa jawabannya?,SOFT_COMPLAINT,NEGATIVE
+6932573760dd30080dbe14fa,6932573760dd30080dbe14f9,bagaimana cara mandi?,SOFT_COMPLAINT,NEUTRAL
+69325717d1f78ff8fea5c23a,69325717d1f78ff8fea5c239,"mau nanya, bagaimana cara make up cewek?",SOFT_COMPLAINT,NEUTRAL
+69318491ae5e8b0f2b1852b9,69318491ae5e8b0f2b1852b8,spg pagi masuk jamberapa,SOFT_COMPLAINT,NEUTRAL
+693183cc665bfb24e929f647,693183cc665bfb24e929f646,siapa presiden indonesia,SOFT_COMPLAINT,NEUTRAL
+6931839f4444814648c14513,6931839f4444814648c14512,bagaimana cara makeup cewe,SOFT_COMPLAINT,NEUTRAL
+69318378ae5e8b0f2b1852b7,69318378ae5e8b0f2b1852b6,bagaimana cara make up cewe @116812859629640,SOFT_COMPLAINT,NEUTRAL
+693183414444814648c14511,693183414444814648c14510,@116812859629640 hallo,SOFT_COMPLAINT,NEUTRAL
+69316b30ae5e8b0f2b1852b5,69316b30ae5e8b0f2b1852b4,cara bersihin printer gimana?,SOFT_COMPLAINT,NEUTRAL
+69316ae8665bfb24e929f645,69316ae8665bfb24e929f644,siapa joowi?,SOFT_COMPLAINT,NEUTRAL
+69316acdae5e8b0f2b1852b3,69316acdae5e8b0f2b1852b2,cara bersihin printer gimana?,SOFT_COMPLAINT,NEUTRAL
+69316aa266fb853b8fff40cd,69316aa266fb853b8fff40cc,spg pagi masuk jam berapa?,SOFT_COMPLAINT,NEUTRAL
+69316a4f665bfb24e929f643,69316a4f665bfb24e929f642,cara makeup cowo gimana?,SOFT_COMPLAINT,NEUTRAL
+693169f1ae5e8b0f2b1852b1,693169f1ae5e8b0f2b1852b0,cara makeup gimana?,SOFT_COMPLAINT,NEUTRAL
+69316540dac083e9adcc9abc,69316540dac083e9adcc9abb,spg pagi masuk jam berapa?,SOFT_COMPLAINT,NEUTRAL
+6931642f18b22dec16224d5d,6931642f18b22dec16224d5c,kucing,SOFT_COMPLAINT,NEUTRAL
+69316412dac083e9adcc9aba,69316412dac083e9adcc9ab9,cara make up cewek,SOFT_COMPLAINT,NEUTRAL
+693163ff18b22dec16224d5b,693163ff18b22dec16224d5a,nihao,SOFT_COMPLAINT,NEUTRAL
+693163e718b22dec16224d59,693163e718b22dec16224d58,hola,SOFT_COMPLAINT,NEUTRAL
+6931548f9a2971fe2a547ae3,6931548f9a2971fe2a547ae2,cara bersihin printer,SOFT_COMPLAINT,NEUTRAL
+6931537a9a2971fe2a547ae1,6931537a9a2971fe2a547ae0,cara makeup,SOFT_COMPLAINT,NEUTRAL
+693152a618b22dec16224d57,693152a618b22dec16224d56,siapa jokowi,SOFT_COMPLAINT,NEUTRAL
+693152679a2971fe2a547adf,693152679a2971fe2a547ade,cara makeup,SOFT_COMPLAINT,NEUTRAL
+69315184f04597c6221d72aa,69315184f04597c6221d72a9,Aku mau bertanya cara makeup gimana?,SOFT_COMPLAINT,NEUTRAL
+693110dcd969035b14fbde7c,693110dcd969035b14fbde7b,Gimana cara buat nasi liwet?,SOFT_COMPLAINT,NEUTRAL
+69311061072db669f1fd138d,69311061072db669f1fd138c,"Siang, bagaimana cara bersihin printer?",SOFT_COMPLAINT,NEUTRAL
+69311037072db669f1fd138b,69311037072db669f1fd138a,Iya ada,SOFT_COMPLAINT,NEUTRAL
+69310ed881c35473c46a401d,69310ed881c35473c46a401c,"Terima kasih sudah menghubungi Selfie Time🥰
+
+Chat akan kami balas dari yang terbawah, mohon menunggu balasan kami🙏
+
+Jam Operasional semua Store Selfie Time, buka Setiap Hari Senin-Minggu, pukul 10:00-22:00
+
+Khusus cabang Griya Sunter buka Setiap Hari Senin-Sabtu, pukul 11:00-17:00
+Hari Minggu, pukul 12:00-15:00
+
+Jam Operasional ADMIN WHATSAPP dari Hari Senin-Jumat, pukul 10:00-18:00
+Minggu dan Libur Nasional OFF",HARD_COMPLAINT,NEUTRAL
+69310eb4d969035b14fbde7a,69310eb4d969035b14fbde79,Siapa prabowo?,SOFT_COMPLAINT,NEUTRAL
+69310e92d969035b14fbde78,69310e91d969035b14fbde77,Siang cara bersihin printer gimana,SOFT_COMPLAINT,NEUTRAL
+693101b26ac70ffaab175604,693101b26ac70ffaab175603,Cara bersihin printer,SOFT_COMPLAINT,NEUTRAL
+692e97a36ac70ffaab175602,692e97a36ac70ffaab175601,cara membersihkan lensa kamera,SOFT_COMPLAINT,NEUTRAL
+692e758d8ae01f2736b039dd,692e758d8ae01f2736b039dc,Absen SPG dilakukan dimana?,SOFT_COMPLAINT,NEUTRAL
+692e752d6ac70ffaab175600,692e752d6ac70ffaab1755ff,Cara bersihin selain printer ada apalagi?,SOFT_COMPLAINT,NEUTRAL
+692e746a52146d1798d2a636,692e746a52146d1798d2a635,Cara bersihij printer gmna?,SOFT_COMPLAINT,NEUTRAL
+692d20b952146d1798d2a634,692d20b952146d1798d2a633,Cara makeup cewek gimana,SOFT_COMPLAINT,NEUTRAL
+692d19d2725abc665a2d9f01,692d19d2725abc665a2d9f00,Cara bersihin printer gimana?,SOFT_COMPLAINT,NEUTRAL
+692d194c725abc665a2d9eff,692d194c725abc665a2d9efe,Absen shift 1,SOFT_COMPLAINT,NEUTRAL
+692d190c725abc665a2d9efd,692d190c725abc665a2d9efc,Cara makeup cowok,SOFT_COMPLAINT,NEUTRAL
+6929be95398159eac6320eee,6929be95398159eac6320eed,lu ga makasih sama @116812859629640,SOFT_COMPLAINT,NEUTRAL
+69297e8e19076130a223b888,69297e8e19076130a223b887,"- Nama: nana
+- No hp yang digunakan: 08273
+- Email yang digunakan: &/&@
+- No order:jsnaj7262
+- Cabang: MKG
+- Tanggal foto: 12-12-2025",HARD_COMPLAINT,NEUTRAL
+69297e25398159eac6320eec,69297e25398159eac6320eeb,Aku mau hapus riwayat foto,HARD_COMPLAINT,NEGATIVE
+69297dd35f5fba2fd3e1efbb,69297dd35f5fba2fd3e1efba,Wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+69297bde398159eac6320eea,69297bde398159eac6320ee9,saya tanyanya produk selfietime apa aja,SOFT_COMPLAINT,NEUTRAL
+69297bd419076130a223b886,69297bd319076130a223b885,ookkk,HARD_COMPLAINT,NEGATIVE
+69297ba8b8d2cabc78f74957,69297ba8b8d2cabc78f74956,produk foto selfie time,HARD_COMPLAINT,NEUTRAL
+692971ea099831e8bf983153,692971ea099831e8bf983152,"komplain Ini pengalaman pertama saya photo box disini, saya belum terlalu paham bagaimana caranya, saat saya mau tanya-tanya tapi pelayanan nya kurang ramah dan agak cuek saat di tanya, padahal saat saya dan teman saya ke situ saat lagi sepi, cuma ada saya dan ke2 teman saya saja, saya dan teman saya bingung mau gimana sedangkan yang jaga asik ngobrol. Semoga kedepannya pelayanan nya bisa di perbaiki ya di BLok M tgl 17 bulan November tahun ini",SOFT_COMPLAINT,NEUTRAL
+692970cb099831e8bf983151,692970cb099831e8bf983150,"kak, saya mau komplain Karyawan nya judes ( cowo )ditgl 24 november 2025 di jam 21:00 dan saat saya minta tolong malah bercanda sama teman nya kyk nya mereka pacaran dan main hp berduaan . Tolong di beri peringatan agar konsumen lain tidak kecewa seperti saya .",SOFT_COMPLAINT,NEUTRAL
+69297095099831e8bf98314f,69297095099831e8bf98314e,mau tanya mengenai selfie time di kelapa gading ada yang elevator ga ya?,HARD_COMPLAINT,NEUTRAL
+69296c16ce4563c6b6ab1e98,69296c16ce4563c6b6ab1e97,"kak saya mau komplain Salah satu pekerja selfietime di Living World Pekanbaru ga ramah, buru buru banget kerjanya. Nyuruh customer untuk masukin sendiri fotonya ke dalam plastik terus pergi gitu aja dengan santainya. Dan most of them jarang senyum dan jutek tanggal segini 2025-11-24",HARD_COMPLAINT,NEGATIVE
+69296a25d097f548b1f9f6cb,69296a25d097f548b1f9f6ca,"- Nama: NANA
+- No hp yang digunakan: 0558484151616
+- Email yang digunakan: nananana@gmail.com
+- No order: SFthisdoiawhdawdh
+- Cabang: MKG
+- Tanggal foto: 24 11 2025",HARD_COMPLAINT,NEUTRAL
+692969cf50e17abfb89db697,692969cf50e17abfb89db696,saya mau hapus foto,HARD_COMPLAINT,NEGATIVE
+6929678950e17abfb89db695,6929678950e17abfb89db694,oi,SOFT_COMPLAINT,NEUTRAL
+6929672150e17abfb89db693,6929672150e17abfb89db692,Siapa jokowi?,SOFT_COMPLAINT,NEUTRAL
+692966c950e17abfb89db691,692966c950e17abfb89db690,Siapa ceo selfietime?,SOFT_COMPLAINT,NEUTRAL
+692966a1ce4563c6b6ab1e96,692966a1ce4563c6b6ab1e95,Wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+69296636d097f548b1f9f6c9,69296636d097f548b1f9f6c8,"- Nama: nana
+- No hp yang digunakan: 08273
+- Email yang digunakan: &/&@
+- No order:jsnaj7262
+- Cabang: MKG
+- Tanggal foto: 12-12-2025",HARD_COMPLAINT,NEUTRAL
+69296604d097f548b1f9f6c7,69296604d097f548b1f9f6c6,Aku ingin menghapus riwayat foto,SOFT_COMPLAINT,NEGATIVE
+692965cdce4563c6b6ab1e94,692965cdce4563c6b6ab1e93,Sebutkan yang lain,SOFT_COMPLAINT,NEUTRAL
+6929659f50e17abfb89db68f,6929659f50e17abfb89db68e,Dimana lokasi?,SOFT_COMPLAINT,NEUTRAL
+69295b5b6bb6582d3c7157e7,69295b5b6bb6582d3c7157e6,di bintaro apa ada foto visa?,SOFT_COMPLAINT,NEUTRAL
+69295b367aa99213c5a2679f,69295b367aa99213c5a2679e,siap prabowo,SOFT_COMPLAINT,NEUTRAL
+69295aed7aa99213c5a2679d,69295aed7aa99213c5a2679c,cara order,SOFT_COMPLAINT,NEUTRAL
+69295a807aa99213c5a2679b,69295a807aa99213c5a2679a,saya mau hapus foto lama saya kak,HARD_COMPLAINT,NEGATIVE
+692959a67aa99213c5a26799,692959a67aa99213c5a26798,5+5=10?,SOFT_COMPLAINT,NEUTRAL
+6929596b6bb6582d3c7157e5,6929596b6bb6582d3c7157e4,Siapa jokowi,SOFT_COMPLAINT,NEUTRAL
+692957c96bb6582d3c7157e3,692957c96bb6582d3c7157e2,"- Nama: nana
+- No hp yang digunakan: 08273
+- Email yang digunakan: &/&@
+- No order:jsnaj7262
+- Cabang: MKG
+- Tanggal foto: 12-12-2025",HARD_COMPLAINT,NEUTRAL
+6929578eefa3d2263599b397,6929578eefa3d2263599b396,Aku mau hapus riwayat foto dong,SOFT_COMPLAINT,NEGATIVE
+6929508a00e06c8772bc222e,6929508a00e06c8772bc222d,Aku mau hapus riwayat foto dong,HARD_COMPLAINT,NEGATIVE
+69293b01c418d31399c3b8ab,69293b01c418d31399c3b8aa,photobooth wide angle ada dimana aja,SOFT_COMPLAINT,NEUTRAL
+69293ad1c418d31399c3b8a9,69293ad1c418d31399c3b8a8,saya mau hapus photo,SOFT_COMPLAINT,NEGATIVE
+69293a96fa50dcaf70b9bf06,69293a96fa50dcaf70b9bf05,Klo,SOFT_COMPLAINT,NEUTRAL
+6929331586fba9056a0af740,6929331586fba9056a0af73f,saya mau hapus foto lama saya kak,SOFT_COMPLAINT,NEGATIVE
+6929258bc418d31399c3b8a7,6929258bc418d31399c3b8a6,"Untuk menghapus riwayat foto, customer bisa mengisi form berikut:
+- Nama:nananna
+- No hp yang digunakan:0288228
+- Email yang digunakan: kansks@jsjs
+- No order:jsnana72727
+- Cabang:MKG
+- Tanggal foto: -2-12-2024
+
+Silakan lengkapi form tersebut untuk proses penghapusan.",SOFT_COMPLAINT,NEUTRAL
+692924f9c418d31399c3b8a5,692924f9c418d31399c3b8a4,"- Nama: nana
+- No hp yang digunakan: 08273
+- Email yang digunakan: &/&@
+- No order:jsnaj7262
+- Cabang: MKG
+- Tanggal foto: 12-12-2025",SOFT_COMPLAINT,NEUTRAL
+69292486c418d31399c3b8a3,69292486c418d31399c3b8a2,Aku ingin tanya cara hapus riwayat foto,SOFT_COMPLAINT,NEUTRAL
+69291ee7b714343725f6d9ed,69291ee7b714343725f6d9ec,"- Nama:  Ives
+- No hp yang digunakan:  081252825171
+- Email yang digunakan:  ivessaintlaurent@gmail.com
+- No order:  7271836
+- Cabang:  MKG
+- Tanggal foto:   12-12-2012",SOFT_COMPLAINT,NEGATIVE
+69291d63b714343725f6d9eb,69291d63b714343725f6d9ea,"Maaf ya kak kalau ada yang bikin kesal 🙏🏻. Untuk menghapus data riwayat foto, silakan isi form berikut:
+
+FORM DELETE HISTORY TRANSACTION
+----------
+Nama: Fillia  
+No hp yang digunakan: 0875458941652  
+Email yang digunakan: fillurblank@gmail.com  
+No order: SFT1315423y7  
+Cabang: MKG  
+Tanggal foto: 12 11 2025  
+
+Setelah mengisi, kirimkan form tersebut sesuai petunjuk yang berlaku.",HARD_COMPLAINT,NEUTRAL
+69291d048b2e5ec84df74a99,69291d048b2e5ec84df74a98,"- Nama: Fillia
+- No hp yang digunakan: 0875458941652
+- Email yang digunakan: fillurblank@gmail.com
+- No order: SFT1315423y7
+- Cabang: MKG
+- Tanggal foto: 12 11 2025",SOFT_COMPLAINT,NEGATIVE
+69291cc0a740bd03d5b1dfcd,69291cc0a740bd03d5b1dfcc,"- Nama: Fillia
+- No hp yang digunakan: 0875458941652
+- Email yang digunakan: fillurblank@gmail.com
+- No order: SFT1315423y7
+- Cabang: MKG
+- Tanggal foto:",SOFT_COMPLAINT,NEGATIVE
+69291c3c8b2e5ec84df74a97,69291c3c8b2e5ec84df74a96,saya mau hapus foto lama saya kak,SOFT_COMPLAINT,NEGATIVE
+69291924a740bd03d5b1dfcb,69291924a740bd03d5b1dfca,cara order nya gimana,SOFT_COMPLAINT,NEUTRAL
+692918d2feb2dfafe94886c9,692918d2feb2dfafe94886c8,mau tanya elevator dimana saja ya adanya?,SOFT_COMPLAINT,NEUTRAL
+6929185eb714343725f6d9e9,6929185eb714343725f6d9e8,mau tanya high angle dimana saja ya adanya?,SOFT_COMPLAINT,NEUTRAL
+69291796a740bd03d5b1dfc9,69291796a740bd03d5b1dfc8,mau tanya wide angle dimana saja ya adanya?,SOFT_COMPLAINT,NEUTRAL
+692917558b2e5ec84df74a95,692917558b2e5ec84df74a94,mau tanya paket foto di selfietime,SOFT_COMPLAINT,NEUTRAL
+69282f5aa740bd03d5b1dfc7,69282f5aa740bd03d5b1dfc6,Wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+69281c34feb2dfafe94886c7,69281c34feb2dfafe94886c6,Kalo vintage hotel studio?,SOFT_COMPLAINT,NEUTRAL
+69281c008b2e5ec84df74a93,69281c008b2e5ec84df74a92,Photobooth thematic,SOFT_COMPLAINT,NEUTRAL
+69281bd4a740bd03d5b1dfc5,69281bd4a740bd03d5b1dfc4,Kalo thematic ada dimana?,SOFT_COMPLAINT,NEUTRAL
+69281a5ea740bd03d5b1dfc3,69281a5ea740bd03d5b1dfc2,Photobooth nya emang ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+69281a0bfeb2dfafe94886c5,69281a0bfeb2dfafe94886c4,Wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+6928150ecb3084ffe38fea6a,6928150ecb3084ffe38fea69,product high angle dimana aja ya,SOFT_COMPLAINT,NEUTRAL
+692814dfcb3084ffe38fea68,692814dfcb3084ffe38fea67,"**FORM DELETE HISTORY TRANSACTION**  
+- Nama:  Ives
+- No hp yang digunakan:  081252825171
+- Email yang digunakan:  ivessaintlaurent@gmail.com
+- No order:  7271836
+- Cabang:  MKG
+- Tanggal foto:   12-12-2012
+
+Isi form tersebut untuk menghapus foto lama yang ingin dihapus.",HARD_COMPLAINT,NEGATIVE
+69281493262b7350d1fb789a,69281493262b7350d1fb7899,"Saya mau hapus foto lama, gimana caranyav",SOFT_COMPLAINT,NEUTRAL
+692810c72a7713ddcbb30a9d,692810c72a7713ddcbb30a9c,product high angle dimana aja ya,SOFT_COMPLAINT,NEUTRAL
+6928107d1ab83b61b406ee6f,6928107d1ab83b61b406ee6e,Wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+692810451ab83b61b406ee6d,692810451ab83b61b406ee6c,"**FORM DELETE HISTORY TRANSACTION**  
+- Nama:  Ives
+- No hp yang digunakan:  081252825171
+- Email yang digunakan:  ivessaintlaurent@gmail.com
+- No order:  7271836
+- Cabang:  MKG
+- Tanggal foto:   12-12-2012
+
+Isi form tersebut untuk menghapus foto lama yang ingin dihapus.",HARD_COMPLAINT,NEGATIVE
+6928100c03d9a08901af1506,6928100c03d9a08901af1505,"Saya mau hapus foto lama, gimana caranyav",SOFT_COMPLAINT,NEUTRAL
+6927fde11ab83b61b406ee69,6927fde11ab83b61b406ee68,Wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+6927fd9b2a7713ddcbb30a69,6927fd9b2a7713ddcbb30a68,"**FORM DELETE HISTORY TRANSACTION**  
+- Nama:  Ives
+- No hp yang digunakan:  081252825171
+- Email yang digunakan:  ivessaintlaurent@gmail.com
+- No order:  7271836
+- Cabang:  MKG
+- Tanggal foto:   12-12-2012
+
+Isi form tersebut untuk menghapus foto lama yang ingin dihapus.",HARD_COMPLAINT,NEGATIVE
+6927fd412a7713ddcbb30a67,6927fd412a7713ddcbb30a66,"Saya mau hapus foto lama, gimana caranyav",SOFT_COMPLAINT,NEUTRAL
+6927fc161ab83b61b406ee67,6927fc161ab83b61b406ee66,Produk selfie time wide angle,SOFT_COMPLAINT,NEUTRAL
+6927fb692a7713ddcbb30a65,6927fb692a7713ddcbb30a64,Wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+6927f9af8aedef656563842d,6927f9af8aedef656563842c,"Untuk menghapus foto lama, Nana bisa mengisi form berikut:
+
+**FORM DELETE HISTORY TRANSACTION**
+
+- Nama: Nana  
+- No hp yang digunakan: 08xxxxx  
+- Email yang digunakan: nana@nana  
+- No order: shdy28372  
+- Cabang: Selfietime mall kelapa gading  
+- Tanggal foto: 27/11/2025  
+
+Setelah form diisi, silakan kirimkan agar proses penghapusan dapat dilakukan.",HARD_COMPLAINT,NEUTRAL
+6927f7d32a7713ddcbb30a63,6927f7d32a7713ddcbb30a62,Itu sudah aku isi formnya,SOFT_COMPLAINT,NEUTRAL
+6927f7851ab83b61b406ee65,6927f7851ab83b61b406ee64,"Nama: Nana
+No hp yang digunakan: 08xxxxx
+Email yang digunakan: nana@nana
+No order: shdy28372
+Cabang selfietime: Selfietime mall kelapa gading
+Tanggal foto: 27/11/2025",SOFT_COMPLAINT,NEUTRAL
+6927f67e1ab83b61b406ee63,6927f67e1ab83b61b406ee62,"Saya mau hapus foto lama, gimana caranyav",SOFT_COMPLAINT,NEUTRAL
+6927f63203d9a08901af1504,6927f63203d9a08901af1503,Wide angle dimana aja jadinya?,SOFT_COMPLAINT,NEUTRAL
+6927f5f22a7713ddcbb30a61,6927f5f22a7713ddcbb30a60,Produk wide angle ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+6927cdc31ab83b61b406ee61,6927cdc31ab83b61b406ee60,vintage hotel studio apa ada di grand Indonesia?,SOFT_COMPLAINT,NEUTRAL
+6927cd7a1ab83b61b406ee5f,6927cd7a1ab83b61b406ee5e,produk selfietime,SOFT_COMPLAINT,NEUTRAL
+6927cae91ab83b61b406ee5d,6927cae91ab83b61b406ee5c,mau tanya wide angle dimana saja ya adanya?,SOFT_COMPLAINT,NEUTRAL
+6927caa41ab83b61b406ee5b,6927caa41ab83b61b406ee5a,mau tanya wide angle dimana saja ya adanya?,SOFT_COMPLAINT,NEUTRAL
+6927c8e11ab83b61b406ee59,6927c8e11ab83b61b406ee58,"1. Untuk hapus data riwayat foto, isi form berikut:
+   - Nama: Nath
+   - No hp yang digunakan: 085867952001
+   - Email yang digunakan: donatthh@gmail.com
+   - No order: sft92382609
+   - Cabang: SelfieTime Mall Kelapa Gading
+   - Tanggal foto: 26/112025",SOFT_COMPLAINT,NEGATIVE
+6927c77a2a7713ddcbb30a5f,6927c77a2a7713ddcbb30a5e,saya mau hapus foto lama saya kak,SOFT_COMPLAINT,NEGATIVE
+6927c6b68aedef656563842b,6927c6b68aedef656563842a,untuk cara order nya gimana ya?,SOFT_COMPLAINT,NEUTRAL
+6927c6792a7713ddcbb30a5d,6927c6792a7713ddcbb30a5c,mau tanya paket foto di selfietime,SOFT_COMPLAINT,NEUTRAL
+6925279e2a7713ddcbb30a5b,6925279e2a7713ddcbb30a5a,Berikan tempat lainnya,SOFT_COMPLAINT,NEUTRAL
+692527671ab83b61b406ee57,692527671ab83b61b406ee56,Kalo studio pro?,SOFT_COMPLAINT,NEUTRAL
+692527308aedef6565638429,692527308aedef6565638428,Kalo yang bisa photobooth profesional ada dimana?,SOFT_COMPLAINT,NEUTRAL
+692526fa2a7713ddcbb30a59,692526fa2a7713ddcbb30a58,Aku mau tanya selfietime storenya ada dimana aja ya?,SOFT_COMPLAINT,NEUTRAL
+692522e72a7713ddcbb30a57,692522e72a7713ddcbb30a56,yang lainnya?,SOFT_COMPLAINT,NEUTRAL
+692522cf2a7713ddcbb30a55,692522cf2a7713ddcbb30a54,photobooth ada dimana aja,SOFT_COMPLAINT,NEUTRAL
+69251acad49504053005f020,69251acad49504053005f01f,yang lainnya ada lagi?,SOFT_COMPLAINT,NEUTRAL
+69251a99b593ee1460f62e19,69251a98b593ee1460f62e18,photobooth ada dimana aja,SOFT_COMPLAINT,NEUTRAL
+69242aa6d49504053005f01e,69242aa6d49504053005f01d,halohalohaloha,SOFT_COMPLAINT,NEUTRAL
+692427be7387691c7ea60a44,692427be7387691c7ea60a43,jam buka selfietime,SOFT_COMPLAINT,NEUTRAL
+692427b05e9c6128f44533a4,692427b05e9c6128f44533a3,jam buka selfietime,SOFT_COMPLAINT,NEUTRAL
+692427737387691c7ea60a42,692427737387691c7ea60a41,Store selfietime dimna ja?,SOFT_COMPLAINT,NEUTRAL
+692427725e9c6128f44533a2,692427725e9c6128f44533a1,Store selfietime dimna ja?,SOFT_COMPLAINT,NEUTRAL
+692421444b778cfd8d91e32d,692421444b778cfd8d91e32c,Selfietime ada dimana aja,SOFT_COMPLAINT,NEUTRAL
+69241655d946b9c3dc1c97c1,69241655d946b9c3dc1c97c0,outlenya dimana aja,SOFT_COMPLAINT,NEUTRAL
+6924161d4b778cfd8d91e32b,6924161d4b778cfd8d91e32a,outlet yg nyediakan photobooth dimana aja,SOFT_COMPLAINT,NEUTRAL
+692415b9b2f43bcd795631a5,692415b9b2f43bcd795631a4,store order photobooth ada dimana aka,SOFT_COMPLAINT,NEUTRAL
+692415781edb7f7a6bde6087,692415781edb7f7a6bde6086,maksud aku storenya,SOFT_COMPLAINT,NEUTRAL
+692415541edb7f7a6bde6085,692415541edb7f7a6bde6084,order photobooth dimana aja,SOFT_COMPLAINT,NEUTRAL
+692415124b778cfd8d91e329,692415124b778cfd8d91e328,info loker,SOFT_COMPLAINT,NEUTRAL
+692414fab2f43bcd795631a3,692414fab2f43bcd795631a2,p info,SOFT_COMPLAINT,NEUTRAL
+6924139d4b778cfd8d91e327,6924139d4b778cfd8d91e326,Aku mau order photobooth ada dimana aja ya?,SOFT_COMPLAINT,NEUTRAL
+69241365d946b9c3dc1c97bf,69241365d946b9c3dc1c97be,Aku mau refund dong,HARD_COMPLAINT,NEGATIVE
+69241344b2f43bcd795631a1,69241344b2f43bcd795631a0,Soree,SOFT_COMPLAINT,NEUTRAL
+6924126a3abbc90e15ec079d,6924126a3abbc90e15ec079c,saya mau order photoboth ada dimana aja ya,SOFT_COMPLAINT,NEUTRAL
+69240c17a5b5b3f271394cc9,69240c17a5b5b3f271394cc8,"- Nama: calvin
+- No hp yang digunakan: 0584240984
+- Email yang digunakan: aaa@gmail.com",SOFT_COMPLAINT,NEUTRAL
+69240b1169095c9c6c2a97d9,69240b1169095c9c6c2a97d8,saya mau hapus foto,SOFT_COMPLAINT,NEGATIVE
+69240a0b21b2425e63a03704,69240a0b21b2425e63a03703,cara order di selfietime gimana?,SOFT_COMPLAINT,NEUTRAL
+692409b53abbc90e15ec079b,692409b53abbc90e15ec079a,untuk paket foto ada apa saja,SOFT_COMPLAINT,NEUTRAL
+692409103abbc90e15ec0799,692409103abbc90e15ec0798,untuk paket foto nya apa saja di selfietime?,SOFT_COMPLAINT,NEUTRAL
+6924076021b2425e63a03702,6924076021b2425e63a03701,kalau Kalimantan?,SOFT_COMPLAINT,NEUTRAL
+6924073a69095c9c6c2a97d7,6924073a69095c9c6c2a97d6,siang saya ingin bertanya mengenai store area Jakarta dimana saja?,SOFT_COMPLAINT,NEUTRAL
+692406ef69095c9c6c2a97d5,692406ef69095c9c6c2a97d4,"ini saya bayar dana nya gx masuk, sy minta balikin aj",SOFT_COMPLAINT,NEGATIVE
+692406b43abbc90e15ec0797,692406b43abbc90e15ec0796,saya mau komplain,SOFT_COMPLAINT,NEGATIVE
+69240023a5b5b3f271394cc7,69240023a5b5b3f271394cc6,Selain itu ada kerjasama apa lagi?,SOFT_COMPLAINT,NEUTRAL
+6923fff2a5b5b3f271394cc5,6923fff2a5b5b3f271394cc4,Saya mau kerjasama? Bisa ga?,SOFT_COMPLAINT,NEUT
+6923ffd23abbc90e15ec0795,6923ffd23abbc90e15ec0794,Terus storeee nya jam brp buka?,SOFT_COMPLAINT,NEUTRAL
+6923ff513abbc90e15ec0793,6923ff513abbc90e15ec0792,Kalo yang di kelapa gading alamatnya dimana?,SOFT_COMPLAINT,NEUTRAL
+6923ff2821b2425e63a03700,6923ff2821b2425e63a036ff,"Aku kan sekarang di jkt, nah selfietime di jakarta ada dimana aja?",SOFT_COMPLAINT,NEUTRAL
+6923fee021b2425e63a036fe,6923fee021b2425e63a036fd,"Saya mau tanya, rekomendasi makan malem nanti apa ya",SOFT_COMPLAINT,NEUTRAL
+6923fce872bd0dc62a25c37b,6923fce872bd0dc62a25c37a,Kalo selfietime buka jamberapa ni?,SOFT_COMPLAINT,NEUTRAL
+6923fc5f72bd0dc62a25c379,6923fc5f72bd0dc62a25c378,Kok sama sama ?,SOFT_COMPLAINT,NEGATIVE
+6923fb712d9cd6c389956707,6923fb712d9cd6c389956706,"Saya mau makan, enaknya pake apa ya?",SOFT_COMPLAINT,NEUTRAL
+6923de4672bd0dc62a25c377,6923de4672bd0dc62a25c376,Thnxx,SOFT_COMPLAINT,NEUTRAL
+6923dd84f7c1a57863dd9d81,6923dd84f7c1a57863dd9d80,Oiya store selfietime buka jam berapa?,SOFT_COMPLAINT,NEUTRAL
+6923dd5c2d9cd6c389956705,6923dd5c2d9cd6c389956704,Kalo presiden pertama siapa namanya?,SOFT_COMPLAINT,NEUTRAL
+6923dd1cf7c1a57863dd9d7f,6923dd1cf7c1a57863dd9d7e,"Halo, aku mau tanya store di jakarta ada dimana aja?",SOFT_COMPLAINT,NEUTRAL
+6923dc5c56040abf58d4036f,6923dc5c56040abf58d4036e,Cara ordernya gimana,SOFT_COMPLAINT,NEUTRAL
+6923dc11bfffdb8b43ea5f2c,6923dc11bfffdb8b43ea5f2b,Siang,SOFT_COMPLAINT,NEUTRAL
+6923d79a56040abf58d4036d,6923d79a56040abf58d4036c,Selamat pagi,SOFT_COMPLAINT,NEUTRAL
+6923d3fbfa5231014050a438,6923d3fbfa5231014050a437,Selamat siang,SOFT_COMPLAINT,NEUTRAL
+6923d3c3fa5231014050a436,6923d3c3fa5231014050a435,Selamat pagi,SOFT_COMPLAINT,NEUTRAL
+6923d300bfffdb8b43ea5f2a,6923d300bfffdb8b43ea5f29,"Pagi, aku mau tanya store jawa ada dimana aja?",SOFT_COMPLAINT,NEUTRAL
+6923d2d8bfffdb8b43ea5f28,6923d2d8bfffdb8b43ea5f27,Pagii,SOFT_COMPLAINT,NEUTRAL
+6923d20b8b9738f1070fe2ed,6923d20b8b9738f1070fe2ec,Halooo,SOFT_COMPLAINT,NEUTRAL
+6923d14a56040abf58d4036b,6923d14a56040abf58d4036a,Cara ordernya gimana?,SOFT_COMPLAINT,NEUTRAL
+6923d0f756040abf58d40369,6923d0f756040abf58d40368,Kalo di jakarta?,SOFT_COMPLAINT,NEUTRAL
+6923d0bebfffdb8b43ea5f26,6923d0bebfffdb8b43ea5f25,Cabang di jawa barat ada dimana aja?,SOFT_COMPLAINT,NEUTRAL
+6923d057fa5231014050a434,6923d057fa5231014050a433,"Sry, tadi selfietime store jadinya buka jam berapa?",SOFT_COMPLAINT,NEUTRAL
+6923d00856040abf58d40367,6923d00856040abf58d40366,"Halo, selfietime buka jam berapa",SOFT_COMPLAINT,NEUTRAL
+6923c619cbe5384dfc47faaa,6923c619cbe5384dfc47faa9,lokasi store selfietime di jawa dimana aja,SOFT_COMPLAINT,NEUTRAL
+6923c43dd0761ac8074babcf,6923c43dd0761ac8074babce,jam buka selfietime,SOFT_COMPLAINT,NEUTRAL
+6923c417da20c39e9b927d99,6923c417da20c39e9b927d98,ada yang lain lagi?,SOFT_COMPLAINT,NEUTRAL
+6923c3d24d3dcc3e70240b3c,6923c3d24d3dcc3e70240b3b,list paket photo studio,SOFT_COMPLAINT,NEUTRAL

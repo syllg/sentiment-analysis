@@ -12,3 +12,4 @@ python-dotenv
 torch
 Sastrawi
 pipeline
+requests

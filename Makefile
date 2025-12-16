@@ -7,7 +7,7 @@ install:
 	pip install -r requirements.txt
 
 run:
-	$(UVICORN) api:app --reload
+	$(UVICORN) api:app --reload --port 5000
 
 batch:
 	$(PYTHON) main.py

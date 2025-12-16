@@ -67,7 +67,7 @@ Tips:
    # alias: make run
    # manual: uvicorn api:app --reload
    ```
-2. Visit `http://127.0.0.1:8000/docs` for the Swagger UI or `http://127.0.0.1:8000/redoc` for the ReDoc view.
+2. Visit `http://127.0.0.1:5000/docs` for the Swagger UI or `http://127.0.0.1:5000/redoc` for the ReDoc view.
 3. Use the `/sentiment`, `/sentiment/batch`, or `/sentiment/upload-csv` endpoints to score text.
 
 Environment variables:
@@ -96,6 +96,34 @@ Environment variables:
   ```
   Returns a list with the same schema as the single-text endpoint.
 - `POST /sentiment/upload-csv` – upload a CSV containing a `question` column; returns JSON by default or CSV if `return_format=csv`.
+
+### Extra Admin Endpoints
+
+- `POST /scrape` – trigger the scraper to pull paginated conversations from the upstream API and save pages under the `conversations/` folder. Query params: `api_token` (optional), `page_size` (default 100), `output_dir` (default `conversations`). Returns number of rows saved and merged CSV path.
+
+- `POST /train/upload` – upload a labeled CSV (must be CSV; example file saved as `labeled_conversations.csv`) and start fine-tuning in the background. Query params: `epochs`, `batch_size`, `lr`. Training runs in a background thread and writes the fine-tuned model into `model_out`.
+
+*The `/predict` endpoint is removed — use `/sentiment` for single-text predictions and `/sentiment/batch` or `/sentiment/upload-csv` for batch predictions. These endpoints use the `model_out` model when available and fall back to the contrast-aware pipeline.*
+
+Examples (curl):
+
+Upload labeled CSV and start training:
+
+```bash
+curl -X POST "http://127.0.0.1:5000/train/upload" -F "file=@/path/to/labeled_conversations.csv"
+```
+
+Single-text prediction example:
+
+```bash
+curl -X POST "http://127.0.0.1:5000/sentiment" -H "Content-Type: application/json" -d '{"text":"saya suka produk ini"}'
+```
+
+Trigger scraping:
+
+```bash
+curl -X POST "http://127.0.0.1:5000/scrape?page_size=100"
+```
 
 ## 7. License
 Add your preferred license text or link here.
